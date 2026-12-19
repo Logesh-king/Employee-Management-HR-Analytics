@@ -53,7 +53,3 @@ The project demonstrates how Excel can support HR reporting, employee data manag
 All employee records are fictional sample data created for educational and portfolio purposes.
 ## Author
 Logesh M
-
-## Author
-Logesh M
-:::
