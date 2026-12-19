@@ -1,0 +1,221 @@
+﻿Review_ID,Employee_ID,Employee_Name,Department,KPI_Score,Quality_Score,Goal_Completion,Overall_Score,Performance_Rating,Performance_Band
+REV001,EMP001,Kavya Nair,Engineering,90,85,95,90.00,Excellent,A
+REV002,EMP002,Logesh Reddy,Sales,80,90,85,85.00,Very Good,B
+REV003,EMP003,Sneha Rao,IT,75,80,70,75.00,Good,C
+REV004,EMP004,Keerthi Nair,IT,95,95,90,93.33,Excellent,A
+REV005,EMP005,Ajay Patel,Human Resources,60,70,65,65.00,Average,D
+REV006,EMP006,Nisha Pillai,Finance,60,91,71,74.00,Good,C
+REV007,EMP007,Priya Iyer,Human Resources,80,58,68,68.67,Average,D
+REV008,EMP008,Meena Verma,Engineering,79,66,97,80.67,Very Good,B
+REV009,EMP009,Ishita Kumar,Accounting,57,75,52,61.33,Average,D
+REV010,EMP010,Vikram Nair,Accounting,59,78,81,72.67,Good,C
+REV011,EMP011,Pranav Iyer,Finance,79,87,84,83.33,Very Good,B
+REV012,EMP012,Rohan Patel,Human Resources,72,87,100,86.33,Very Good,B
+REV013,EMP013,Ishita Rao,Accounting,70,62,75,69.00,Average,D
+REV014,EMP014,Kavya Patel,Accounting,83,55,66,68.00,Average,D
+REV015,EMP015,Logesh Verma,Engineering,70,67,61,66.00,Average,D
+REV016,EMP016,Karthik Kumar,Accounting,77,91,92,86.67,Very Good,B
+REV017,EMP017,Asha Singh,IT,95,61,85,80.33,Very Good,B
+REV018,EMP018,Vikram Patel,Marketing,70,57,56,61.00,Average,D
+REV019,EMP019,Nikhil Pillai,Engineering,83,99,90,90.67,Excellent,A
+REV020,EMP020,Nisha Menon,Finance,70,89,84,81.00,Very Good,B
+REV021,EMP021,Deepa Kumar,Accounting,60,98,69,75.67,Good,C
+REV022,EMP022,Manoj Iyer,Sales,80,55,81,72.00,Good,C
+REV023,EMP023,Manoj Patel,Sales,60,97,97,84.67,Very Good,B
+REV024,EMP024,Pooja Verma,Human Resources,91,90,96,92.33,Excellent,A
+REV025,EMP025,Meena Nair,Human Resources,76,93,95,88.00,Very Good,B
+REV026,EMP026,Suresh Menon,Finance,79,99,99,92.33,Excellent,A
+REV027,EMP027,Nisha Sharma,Engineering,87,58,77,74.00,Good,C
+REV028,EMP028,Karthik Kumar,Sales,80,86,77,81.00,Very Good,B
+REV029,EMP029,Divya Patel,Engineering,94,92,52,79.33,Good,C
+REV030,EMP030,Rahul Nair,Sales,85,67,75,75.67,Good,C
+REV031,EMP031,Manoj Rao,Finance,78,88,66,77.33,Good,C
+REV032,EMP032,Nisha Nair,Marketing,90,71,96,85.67,Very Good,B
+REV033,EMP033,Vikram Patel,Marketing,85,78,81,81.33,Very Good,B
+REV034,EMP034,Vikram Patel,Engineering,68,90,53,70.33,Good,C
+REV035,EMP035,Keerthi Pillai,Human Resources,66,85,67,72.67,Good,C
+REV036,EMP036,Asha Pillai,Marketing,97,95,54,82.00,Very Good,B
+REV037,EMP037,Vikram Patel,Accounting,61,90,98,83.00,Very Good,B
+REV038,EMP038,Nikhil Patel,Marketing,83,67,54,68.00,Average,D
+REV039,EMP039,Swathi Pillai,Marketing,94,56,50,66.67,Average,D
+REV040,EMP040,Asha Iyer,Engineering,92,66,51,69.67,Average,D
+REV041,EMP041,Divya Iyer,Accounting,57,92,89,79.33,Good,C
+REV042,EMP042,Deepa Pillai,Sales,90,80,74,81.33,Very Good,B
+REV043,EMP043,Arun Sharma,IT,72,96,75,81.00,Very Good,B
+REV044,EMP044,Ishita Singh,Marketing,66,89,61,72.00,Good,C
+REV045,EMP045,Sneha Iyer,Finance,91,75,67,77.67,Good,C
+REV046,EMP046,Mohan Rao,Engineering,74,62,81,72.33,Good,C
+REV047,EMP047,Rahul Nair,Accounting,82,85,75,80.67,Very Good,B
+REV048,EMP048,Riya Menon,Finance,73,74,86,77.67,Good,C
+REV049,EMP049,Deepa Menon,Marketing,73,98,95,88.67,Very Good,B
+REV050,EMP050,Keerthi Gupta,Sales,94,66,79,79.67,Good,C
+REV051,EMP051,Deepa Singh,Finance,70,74,56,66.67,Average,D
+REV052,EMP052,Aditya Nair,Accounting,93,59,82,78.00,Good,C
+REV053,EMP053,Rahul Rao,Sales,73,66,57,65.33,Average,D
+REV054,EMP054,Kavya Singh,Finance,95,73,54,74.00,Good,C
+REV055,EMP055,Sneha Gupta,Finance,62,60,76,66.00,Average,D
+REV056,EMP056,Sanjay Reddy,Human Resources,71,90,97,86.00,Very Good,B
+REV057,EMP057,Mohan Sharma,IT,96,60,84,80.00,Very Good,B
+REV058,EMP058,Ananya Gupta,Human Resources,84,71,72,75.67,Good,C
+REV059,EMP059,Sanjay Menon,Human Resources,98,97,99,98.00,Excellent,A
+REV060,EMP060,Kavya Verma,Human Resources,94,63,53,70.00,Good,C
+REV061,EMP061,Asha Reddy,Engineering,75,80,96,83.67,Very Good,B
+REV062,EMP062,Rahul Sharma,Finance,60,82,75,72.33,Good,C
+REV063,EMP063,Priya Nair,Engineering,82,64,88,78.00,Good,C
+REV064,EMP064,Pranav Pillai,Sales,79,76,70,75.00,Good,C
+REV065,EMP065,Sanjay Rao,Human Resources,75,66,76,72.33,Good,C
+REV066,EMP066,Ajay Reddy,IT,74,57,83,71.33,Good,C
+REV067,EMP067,Keerthi Menon,Marketing,58,90,60,69.33,Average,D
+REV068,EMP068,Rohan Verma,Sales,70,56,77,67.67,Average,D
+REV069,EMP069,Divya Iyer,Accounting,92,62,83,79.00,Good,C
+REV070,EMP070,Nisha Verma,Accounting,93,73,63,76.33,Good,C
+REV071,EMP071,Pooja Sharma,Accounting,84,88,64,78.67,Good,C
+REV072,EMP072,Priya Rao,Accounting,67,56,78,67.00,Average,D
+REV073,EMP073,Logesh Nair,Engineering,86,92,86,88.00,Very Good,B
+REV074,EMP074,Divya Patel,Finance,96,88,57,80.33,Very Good,B
+REV075,EMP075,Priya Pillai,Finance,58,89,57,68.00,Average,D
+REV076,EMP076,Asha Kumar,Sales,69,75,73,72.33,Good,C
+REV077,EMP077,Rohan Singh,Sales,90,70,75,78.33,Good,C
+REV078,EMP078,Priya Patel,IT,64,84,69,72.33,Good,C
+REV079,EMP079,Nisha Singh,Human Resources,76,63,92,77.00,Good,C
+REV080,EMP080,Divya Singh,Human Resources,81,66,99,82.00,Very Good,B
+REV081,EMP081,Ishita Iyer,IT,86,72,76,78.00,Good,C
+REV082,EMP082,Ananya Nair,Accounting,55,85,80,73.33,Good,C
+REV083,EMP083,Meena Pillai,Engineering,76,79,66,73.67,Good,C
+REV084,EMP084,Suresh Kumar,Human Resources,66,69,93,76.00,Good,C
+REV085,EMP085,Aditya Sharma,Finance,74,61,62,65.67,Average,D
+REV086,EMP086,Nisha Singh,Finance,58,72,96,75.33,Good,C
+REV087,EMP087,Varun Patel,IT,78,75,99,84.00,Very Good,B
+REV088,EMP088,Aditya Kumar,IT,98,61,81,80.00,Very Good,B
+REV089,EMP089,Kavya Patel,Engineering,80,93,91,88.00,Very Good,B
+REV090,EMP090,Priya Singh,Accounting,68,93,68,76.33,Good,C
+REV091,EMP091,Sneha Verma,Marketing,87,89,97,91.00,Excellent,A
+REV092,EMP092,Mohan Menon,Finance,78,57,99,78.00,Good,C
+REV093,EMP093,Logesh Reddy,Engineering,70,93,60,74.33,Good,C
+REV094,EMP094,Mohan Nair,Human Resources,74,94,82,83.33,Very Good,B
+REV095,EMP095,Mohan Sharma,Marketing,89,79,50,72.67,Good,C
+REV096,EMP096,Keerthi Kumar,Human Resources,73,70,73,72.00,Good,C
+REV097,EMP097,Pranav Reddy,Sales,94,97,84,91.67,Excellent,A
+REV098,EMP098,Karthik Patel,Accounting,80,63,98,80.33,Very Good,B
+REV099,EMP099,Keerthi Sharma,Engineering,86,69,66,73.67,Good,C
+REV100,EMP100,Sanjay Kumar,Engineering,79,66,51,65.33,Average,D
+REV101,EMP101,Ajay Reddy,Human Resources,69,58,51,59.33,Needs Improvement,E
+REV102,EMP102,Mohan Kumar,IT,97,70,58,75.00,Good,C
+REV103,EMP103,Rahul Iyer,IT,95,90,81,88.67,Very Good,B
+REV104,EMP104,Keerthi Iyer,Sales,94,80,99,91.00,Excellent,A
+REV105,EMP105,Manoj Patel,Accounting,94,56,66,72.00,Good,C
+REV106,EMP106,Sneha Gupta,IT,98,99,65,87.33,Very Good,B
+REV107,EMP107,Aditya Reddy,Accounting,90,78,65,77.67,Good,C
+REV108,EMP108,Manoj Reddy,Accounting,87,79,89,85.00,Very Good,B
+REV109,EMP109,Priya Pillai,Human Resources,81,69,60,70.00,Good,C
+REV110,EMP110,Pooja Menon,Sales,80,69,82,77.00,Good,C
+REV111,EMP111,Asha Patel,Human Resources,66,77,100,81.00,Very Good,B
+REV112,EMP112,Asha Menon,Finance,88,80,94,87.33,Very Good,B
+REV113,EMP113,Riya Menon,Sales,85,65,73,74.33,Good,C
+REV114,EMP114,Logesh Menon,Engineering,85,69,86,80.00,Very Good,B
+REV115,EMP115,Kavya Patel,Finance,88,69,78,78.33,Good,C
+REV116,EMP116,Pooja Rao,Finance,61,75,73,69.67,Average,D
+REV117,EMP117,Rahul Menon,Human Resources,97,64,100,87.00,Very Good,B
+REV118,EMP118,Keerthi Verma,Accounting,98,58,71,75.67,Good,C
+REV119,EMP119,Asha Patel,Engineering,95,83,75,84.33,Very Good,B
+REV120,EMP120,Lavanya Gupta,Marketing,60,94,60,71.33,Good,C
+REV121,EMP121,Deepa Menon,Engineering,92,97,63,84.00,Very Good,B
+REV122,EMP122,Ajay Verma,Accounting,62,92,84,79.33,Good,C
+REV123,EMP123,Sneha Verma,Marketing,56,79,68,67.67,Average,D
+REV124,EMP124,Varun Pillai,Engineering,94,91,93,92.67,Excellent,A
+REV125,EMP125,Rahul Iyer,Engineering,85,78,87,83.33,Very Good,B
+REV126,EMP126,Sanjay Verma,IT,88,72,74,78.00,Good,C
+REV127,EMP127,Rahul Pillai,Marketing,58,90,76,74.67,Good,C
+REV128,EMP128,Pranav Reddy,Accounting,97,56,76,76.33,Good,C
+REV129,EMP129,Kavya Kumar,IT,76,99,54,76.33,Good,C
+REV130,EMP130,Vikram Patel,Sales,97,85,52,78.00,Good,C
+REV131,EMP131,Lavanya Kumar,Accounting,56,77,98,77.00,Good,C
+REV132,EMP132,Arun Menon,Marketing,56,57,76,63.00,Average,D
+REV133,EMP133,Divya Kumar,Sales,60,65,51,58.67,Needs Improvement,E
+REV134,EMP134,Mohan Kumar,Human Resources,96,83,64,81.00,Very Good,B
+REV135,EMP135,Sneha Verma,IT,74,72,59,68.33,Average,D
+REV136,EMP136,Ajay Nair,Engineering,80,86,80,82.00,Very Good,B
+REV137,EMP137,Rohan Menon,Human Resources,89,73,57,73.00,Good,C
+REV138,EMP138,Meena Rao,Sales,97,82,90,89.67,Very Good,B
+REV139,EMP139,Ishita Pillai,Marketing,87,55,55,65.67,Average,D
+REV140,EMP140,Ishita Kumar,IT,66,76,75,72.33,Good,C
+REV141,EMP141,Mohan Nair,Engineering,95,97,63,85.00,Very Good,B
+REV142,EMP142,Logesh Nair,Engineering,88,77,73,79.33,Good,C
+REV143,EMP143,Rahul Verma,Finance,85,72,82,79.67,Good,C
+REV144,EMP144,Asha Reddy,Engineering,93,71,64,76.00,Good,C
+REV145,EMP145,Deepa Rao,Marketing,62,95,78,78.33,Good,C
+REV146,EMP146,Rahul Rao,Engineering,80,86,75,80.33,Very Good,B
+REV147,EMP147,Sanjay Menon,Finance,91,69,76,78.67,Good,C
+REV148,EMP148,Swathi Sharma,IT,59,88,51,66.00,Average,D
+REV149,EMP149,Vikram Verma,Sales,76,77,80,77.67,Good,C
+REV150,EMP150,Meena Nair,Marketing,57,81,59,65.67,Average,D
+REV151,EMP151,Priya Verma,Sales,63,98,89,83.33,Very Good,B
+REV152,EMP152,Ananya Gupta,Human Resources,66,96,85,82.33,Very Good,B
+REV153,EMP153,Aditya Sharma,Finance,88,55,98,80.33,Very Good,B
+REV154,EMP154,Suresh Gupta,Engineering,98,81,97,92.00,Excellent,A
+REV155,EMP155,Priya Reddy,Marketing,91,55,61,69.00,Average,D
+REV156,EMP156,Lavanya Rao,Engineering,77,87,82,82.00,Very Good,B
+REV157,EMP157,Nisha Gupta,Sales,64,86,78,76.00,Good,C
+REV158,EMP158,Rahul Sharma,Accounting,57,81,61,66.33,Average,D
+REV159,EMP159,Pooja Iyer,Human Resources,69,55,66,63.33,Average,D
+REV160,EMP160,Ananya Patel,Finance,64,61,88,71.00,Good,C
+REV161,EMP161,Karthik Kumar,Finance,56,83,87,75.33,Good,C
+REV162,EMP162,Sneha Menon,Accounting,72,70,59,67.00,Average,D
+REV163,EMP163,Nikhil Menon,Human Resources,62,89,93,81.33,Very Good,B
+REV164,EMP164,Aditya Sharma,Human Resources,55,92,92,79.67,Good,C
+REV165,EMP165,Logesh Menon,Engineering,65,85,56,68.67,Average,D
+REV166,EMP166,Priya Verma,IT,66,61,70,65.67,Average,D
+REV167,EMP167,Aditya Gupta,Marketing,88,72,61,73.67,Good,C
+REV168,EMP168,Meena Iyer,Accounting,75,59,51,61.67,Average,D
+REV169,EMP169,Rahul Nair,Engineering,89,71,87,82.33,Very Good,B
+REV170,EMP170,Logesh Nair,Engineering,67,75,67,69.67,Average,D
+REV171,EMP171,Kavya Kumar,Sales,93,66,77,78.67,Good,C
+REV172,EMP172,Arun Verma,Human Resources,77,94,64,78.33,Good,C
+REV173,EMP173,Vikram Gupta,Engineering,82,90,97,89.67,Very Good,B
+REV174,EMP174,Kavya Reddy,Engineering,55,56,75,62.00,Average,D
+REV175,EMP175,Karthik Menon,Engineering,73,93,90,85.33,Very Good,B
+REV176,EMP176,Mohan Rao,Accounting,68,90,53,70.33,Good,C
+REV177,EMP177,Varun Gupta,Marketing,95,73,99,89.00,Very Good,B
+REV178,EMP178,Asha Rao,Sales,66,69,92,75.67,Good,C
+REV179,EMP179,Meena Nair,Marketing,74,95,50,73.00,Good,C
+REV180,EMP180,Ishita Reddy,Engineering,83,68,80,77.00,Good,C
+REV181,EMP181,Kavya Verma,Marketing,81,80,80,80.33,Very Good,B
+REV182,EMP182,Arun Menon,Finance,57,91,66,71.33,Good,C
+REV183,EMP183,Mohan Rao,Accounting,62,90,90,80.67,Very Good,B
+REV184,EMP184,Deepa Gupta,Human Resources,88,84,56,76.00,Good,C
+REV185,EMP185,Sneha Gupta,IT,60,65,63,62.67,Average,D
+REV186,EMP186,Nisha Reddy,Finance,69,88,56,71.00,Good,C
+REV187,EMP187,Arun Kumar,Finance,83,86,84,84.33,Very Good,B
+REV188,EMP188,Varun Verma,Sales,65,75,94,78.00,Good,C
+REV189,EMP189,Deepa Verma,IT,77,55,69,67.00,Average,D
+REV190,EMP190,Keerthi Iyer,Finance,76,74,97,82.33,Very Good,B
+REV191,EMP191,Swathi Gupta,Finance,66,77,73,72.00,Good,C
+REV192,EMP192,Arun Verma,Human Resources,81,83,68,77.33,Good,C
+REV193,EMP193,Varun Pillai,Engineering,61,68,69,66.00,Average,D
+REV194,EMP194,Kavya Gupta,Human Resources,76,94,77,82.33,Very Good,B
+REV195,EMP195,Manoj Gupta,Finance,55,73,91,73.00,Good,C
+REV196,EMP196,Rahul Gupta,Engineering,93,57,87,79.00,Good,C
+REV197,EMP197,Kavya Nair,Finance,81,61,63,68.33,Average,D
+REV198,EMP198,Deepa Kumar,Marketing,62,90,58,70.00,Good,C
+REV199,EMP199,Ishita Verma,Sales,70,91,66,75.67,Good,C
+REV200,EMP200,Asha Gupta,IT,55,70,80,68.33,Average,D
+REV201,EMP201,Logesh Rao,IT,60,95,68,74.33,Good,C
+REV202,EMP202,Ananya Kumar,Sales,57,69,82,69.33,Average,D
+REV203,EMP203,Rohan Reddy,Finance,78,59,50,62.33,Average,D
+REV204,EMP204,Manoj Patel,Finance,98,58,67,74.33,Good,C
+REV205,EMP205,Ananya Rao,Finance,73,90,95,86.00,Very Good,B
+REV206,EMP206,Rohan Patel,Finance,56,68,83,69.00,Average,D
+REV207,EMP207,Swathi Iyer,Human Resources,68,85,72,75.00,Good,C
+REV208,EMP208,Suresh Kumar,Accounting,85,68,90,81.00,Very Good,B
+REV209,EMP209,Sanjay Verma,IT,77,66,93,78.67,Good,C
+REV210,EMP210,Nisha Gupta,Human Resources,76,68,93,79.00,Good,C
+REV211,EMP211,Karthik Sharma,Finance,83,90,53,75.33,Good,C
+REV212,EMP212,Arun Rao,IT,93,69,95,85.67,Very Good,B
+REV213,EMP213,Pranav Patel,Engineering,55,58,98,70.33,Good,C
+REV214,EMP214,Sanjay Sharma,Accounting,94,96,81,90.33,Excellent,A
+REV215,EMP215,Varun Singh,Sales,95,95,61,83.67,Very Good,B
+REV216,EMP216,Ananya Menon,IT,87,89,90,88.67,Very Good,B
+REV217,EMP217,Pranav Kumar,Accounting,73,69,99,80.33,Very Good,B
+REV218,EMP218,Varun Gupta,Accounting,69,90,89,82.67,Very Good,B
+REV219,EMP219,Asha Singh,Accounting,80,79,93,84.00,Very Good,B
+REV220,EMP220,Rahul Nair,Engineering,76,58,100,78.00,Good,C

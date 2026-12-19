@@ -1,0 +1,1541 @@
+﻿Attendance_ID,Attendance_Date,Employee_ID,Employee_Name,Department,Attendance_Status,In_Time,Out_Time,Hours_Worked,Regular_Hours,Overtime_Hours,Duplicate_Check
+ATT0001,01-Dec-2026,EMP001,Kavya Nair,Engineering,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0002,02-Dec-2026,EMP001,Kavya Nair,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0003,03-Dec-2026,EMP001,Kavya Nair,Engineering,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0004,04-Dec-2026,EMP001,Kavya Nair,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0005,05-Dec-2026,EMP001,Kavya Nair,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0006,06-Dec-2026,EMP001,Kavya Nair,Engineering,Holiday,,,,,,Unique
+ATT0007,07-Dec-2026,EMP001,Kavya Nair,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0008,01-Dec-2026,EMP002,Logesh Reddy,Sales,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0009,02-Dec-2026,EMP002,Logesh Reddy,Sales,Absent,,,,,,Unique
+ATT0010,03-Dec-2026,EMP002,Logesh Reddy,Sales,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0011,04-Dec-2026,EMP002,Logesh Reddy,Sales,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0012,05-Dec-2026,EMP002,Logesh Reddy,Sales,Absent,,,,,,Unique
+ATT0013,06-Dec-2026,EMP002,Logesh Reddy,Sales,Holiday,,,,,,Unique
+ATT0014,07-Dec-2026,EMP002,Logesh Reddy,Sales,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0015,01-Dec-2026,EMP003,Sneha Rao,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0016,02-Dec-2026,EMP003,Sneha Rao,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0017,03-Dec-2026,EMP003,Sneha Rao,IT,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0018,04-Dec-2026,EMP003,Sneha Rao,IT,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0019,05-Dec-2026,EMP003,Sneha Rao,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0020,06-Dec-2026,EMP003,Sneha Rao,IT,Holiday,,,,,,Unique
+ATT0021,07-Dec-2026,EMP003,Sneha Rao,IT,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0022,01-Dec-2026,EMP004,Keerthi Nair,IT,Absent,,,,,,Unique
+ATT0023,02-Dec-2026,EMP004,Keerthi Nair,IT,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0024,03-Dec-2026,EMP004,Keerthi Nair,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0025,04-Dec-2026,EMP004,Keerthi Nair,IT,Leave,,,,,,Unique
+ATT0026,05-Dec-2026,EMP004,Keerthi Nair,IT,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0027,06-Dec-2026,EMP004,Keerthi Nair,IT,Holiday,,,,,,Unique
+ATT0028,07-Dec-2026,EMP004,Keerthi Nair,IT,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0029,01-Dec-2026,EMP005,Ajay Patel,Human Resources,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0030,02-Dec-2026,EMP005,Ajay Patel,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0031,03-Dec-2026,EMP005,Ajay Patel,Human Resources,Leave,,,,,,Unique
+ATT0032,04-Dec-2026,EMP005,Ajay Patel,Human Resources,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0033,05-Dec-2026,EMP005,Ajay Patel,Human Resources,Absent,,,,,,Unique
+ATT0034,06-Dec-2026,EMP005,Ajay Patel,Human Resources,Holiday,,,,,,Unique
+ATT0035,07-Dec-2026,EMP005,Ajay Patel,Human Resources,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0036,01-Dec-2026,EMP006,Nisha Pillai,Finance,Absent,,,,,,Unique
+ATT0037,02-Dec-2026,EMP006,Nisha Pillai,Finance,Absent,,,,,,Unique
+ATT0038,03-Dec-2026,EMP006,Nisha Pillai,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0039,04-Dec-2026,EMP006,Nisha Pillai,Finance,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0040,05-Dec-2026,EMP006,Nisha Pillai,Finance,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0041,06-Dec-2026,EMP006,Nisha Pillai,Finance,Holiday,,,,,,Unique
+ATT0042,07-Dec-2026,EMP006,Nisha Pillai,Finance,Leave,,,,,,Unique
+ATT0043,01-Dec-2026,EMP007,Priya Iyer,Human Resources,Absent,,,,,,Unique
+ATT0044,02-Dec-2026,EMP007,Priya Iyer,Human Resources,Absent,,,,,,Unique
+ATT0045,03-Dec-2026,EMP007,Priya Iyer,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0046,04-Dec-2026,EMP007,Priya Iyer,Human Resources,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0047,05-Dec-2026,EMP007,Priya Iyer,Human Resources,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0048,06-Dec-2026,EMP007,Priya Iyer,Human Resources,Holiday,,,,,,Unique
+ATT0049,07-Dec-2026,EMP007,Priya Iyer,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0050,01-Dec-2026,EMP008,Meena Verma,Engineering,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0051,02-Dec-2026,EMP008,Meena Verma,Engineering,Leave,,,,,,Unique
+ATT0052,03-Dec-2026,EMP008,Meena Verma,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0053,04-Dec-2026,EMP008,Meena Verma,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0054,05-Dec-2026,EMP008,Meena Verma,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0055,06-Dec-2026,EMP008,Meena Verma,Engineering,Holiday,,,,,,Unique
+ATT0056,07-Dec-2026,EMP008,Meena Verma,Engineering,Absent,,,,,,Unique
+ATT0057,01-Dec-2026,EMP009,Ishita Kumar,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0058,02-Dec-2026,EMP009,Ishita Kumar,Accounting,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0059,03-Dec-2026,EMP009,Ishita Kumar,Accounting,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0060,04-Dec-2026,EMP009,Ishita Kumar,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0061,05-Dec-2026,EMP009,Ishita Kumar,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0062,06-Dec-2026,EMP009,Ishita Kumar,Accounting,Holiday,,,,,,Unique
+ATT0063,07-Dec-2026,EMP009,Ishita Kumar,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0064,01-Dec-2026,EMP010,Vikram Nair,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0065,02-Dec-2026,EMP010,Vikram Nair,Accounting,Absent,,,,,,Unique
+ATT0066,03-Dec-2026,EMP010,Vikram Nair,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0067,04-Dec-2026,EMP010,Vikram Nair,Accounting,Absent,,,,,,Unique
+ATT0068,05-Dec-2026,EMP010,Vikram Nair,Accounting,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0069,06-Dec-2026,EMP010,Vikram Nair,Accounting,Holiday,,,,,,Unique
+ATT0070,07-Dec-2026,EMP010,Vikram Nair,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0071,01-Dec-2026,EMP011,Pranav Iyer,Finance,Leave,,,,,,Unique
+ATT0072,02-Dec-2026,EMP011,Pranav Iyer,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0073,03-Dec-2026,EMP011,Pranav Iyer,Finance,Leave,,,,,,Unique
+ATT0074,04-Dec-2026,EMP011,Pranav Iyer,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0075,05-Dec-2026,EMP011,Pranav Iyer,Finance,Leave,,,,,,Unique
+ATT0076,06-Dec-2026,EMP011,Pranav Iyer,Finance,Holiday,,,,,,Unique
+ATT0077,07-Dec-2026,EMP011,Pranav Iyer,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0078,01-Dec-2026,EMP012,Rohan Patel,Human Resources,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0079,02-Dec-2026,EMP012,Rohan Patel,Human Resources,Absent,,,,,,Unique
+ATT0080,03-Dec-2026,EMP012,Rohan Patel,Human Resources,Leave,,,,,,Unique
+ATT0081,04-Dec-2026,EMP012,Rohan Patel,Human Resources,Absent,,,,,,Unique
+ATT0082,05-Dec-2026,EMP012,Rohan Patel,Human Resources,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0083,06-Dec-2026,EMP012,Rohan Patel,Human Resources,Holiday,,,,,,Unique
+ATT0084,07-Dec-2026,EMP012,Rohan Patel,Human Resources,Absent,,,,,,Unique
+ATT0085,01-Dec-2026,EMP013,Ishita Rao,Accounting,Leave,,,,,,Unique
+ATT0086,02-Dec-2026,EMP013,Ishita Rao,Accounting,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0087,03-Dec-2026,EMP013,Ishita Rao,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0088,04-Dec-2026,EMP013,Ishita Rao,Accounting,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0089,05-Dec-2026,EMP013,Ishita Rao,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0090,06-Dec-2026,EMP013,Ishita Rao,Accounting,Holiday,,,,,,Unique
+ATT0091,07-Dec-2026,EMP013,Ishita Rao,Accounting,Absent,,,,,,Unique
+ATT0092,01-Dec-2026,EMP014,Kavya Patel,Accounting,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0093,02-Dec-2026,EMP014,Kavya Patel,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0094,03-Dec-2026,EMP014,Kavya Patel,Accounting,Leave,,,,,,Unique
+ATT0095,04-Dec-2026,EMP014,Kavya Patel,Accounting,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0096,05-Dec-2026,EMP014,Kavya Patel,Accounting,Leave,,,,,,Unique
+ATT0097,06-Dec-2026,EMP014,Kavya Patel,Accounting,Holiday,,,,,,Unique
+ATT0098,07-Dec-2026,EMP014,Kavya Patel,Accounting,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0099,01-Dec-2026,EMP015,Logesh Verma,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0100,02-Dec-2026,EMP015,Logesh Verma,Engineering,Absent,,,,,,Unique
+ATT0101,03-Dec-2026,EMP015,Logesh Verma,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0102,04-Dec-2026,EMP015,Logesh Verma,Engineering,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0103,05-Dec-2026,EMP015,Logesh Verma,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0104,06-Dec-2026,EMP015,Logesh Verma,Engineering,Holiday,,,,,,Unique
+ATT0105,07-Dec-2026,EMP015,Logesh Verma,Engineering,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0106,01-Dec-2026,EMP016,Karthik Kumar,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0107,02-Dec-2026,EMP016,Karthik Kumar,Accounting,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0108,03-Dec-2026,EMP016,Karthik Kumar,Accounting,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0109,04-Dec-2026,EMP016,Karthik Kumar,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0110,05-Dec-2026,EMP016,Karthik Kumar,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0111,06-Dec-2026,EMP016,Karthik Kumar,Accounting,Holiday,,,,,,Unique
+ATT0112,07-Dec-2026,EMP016,Karthik Kumar,Accounting,Leave,,,,,,Unique
+ATT0113,01-Dec-2026,EMP017,Asha Singh,IT,Leave,,,,,,Unique
+ATT0114,02-Dec-2026,EMP017,Asha Singh,IT,Absent,,,,,,Unique
+ATT0115,03-Dec-2026,EMP017,Asha Singh,IT,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0116,04-Dec-2026,EMP017,Asha Singh,IT,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0117,05-Dec-2026,EMP017,Asha Singh,IT,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0118,06-Dec-2026,EMP017,Asha Singh,IT,Holiday,,,,,,Unique
+ATT0119,07-Dec-2026,EMP017,Asha Singh,IT,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0120,01-Dec-2026,EMP018,Vikram Patel,Marketing,Leave,,,,,,Unique
+ATT0121,02-Dec-2026,EMP018,Vikram Patel,Marketing,Leave,,,,,,Unique
+ATT0122,03-Dec-2026,EMP018,Vikram Patel,Marketing,Leave,,,,,,Unique
+ATT0123,04-Dec-2026,EMP018,Vikram Patel,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0124,05-Dec-2026,EMP018,Vikram Patel,Marketing,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0125,06-Dec-2026,EMP018,Vikram Patel,Marketing,Holiday,,,,,,Unique
+ATT0126,07-Dec-2026,EMP018,Vikram Patel,Marketing,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0127,01-Dec-2026,EMP019,Nikhil Pillai,Engineering,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0128,02-Dec-2026,EMP019,Nikhil Pillai,Engineering,Leave,,,,,,Unique
+ATT0129,03-Dec-2026,EMP019,Nikhil Pillai,Engineering,Absent,,,,,,Unique
+ATT0130,04-Dec-2026,EMP019,Nikhil Pillai,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0131,05-Dec-2026,EMP019,Nikhil Pillai,Engineering,Leave,,,,,,Unique
+ATT0132,06-Dec-2026,EMP019,Nikhil Pillai,Engineering,Holiday,,,,,,Unique
+ATT0133,07-Dec-2026,EMP019,Nikhil Pillai,Engineering,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0134,01-Dec-2026,EMP020,Nisha Menon,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0135,02-Dec-2026,EMP020,Nisha Menon,Finance,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0136,03-Dec-2026,EMP020,Nisha Menon,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0137,04-Dec-2026,EMP020,Nisha Menon,Finance,Leave,,,,,,Unique
+ATT0138,05-Dec-2026,EMP020,Nisha Menon,Finance,Absent,,,,,,Unique
+ATT0139,06-Dec-2026,EMP020,Nisha Menon,Finance,Holiday,,,,,,Unique
+ATT0140,07-Dec-2026,EMP020,Nisha Menon,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0141,01-Dec-2026,EMP021,Deepa Kumar,Accounting,Absent,,,,,,Unique
+ATT0142,02-Dec-2026,EMP021,Deepa Kumar,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0143,03-Dec-2026,EMP021,Deepa Kumar,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0144,04-Dec-2026,EMP021,Deepa Kumar,Accounting,Leave,,,,,,Unique
+ATT0145,05-Dec-2026,EMP021,Deepa Kumar,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0146,06-Dec-2026,EMP021,Deepa Kumar,Accounting,Holiday,,,,,,Unique
+ATT0147,07-Dec-2026,EMP021,Deepa Kumar,Accounting,Leave,,,,,,Unique
+ATT0148,01-Dec-2026,EMP022,Manoj Iyer,Sales,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0149,02-Dec-2026,EMP022,Manoj Iyer,Sales,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0150,03-Dec-2026,EMP022,Manoj Iyer,Sales,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0151,04-Dec-2026,EMP022,Manoj Iyer,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0152,05-Dec-2026,EMP022,Manoj Iyer,Sales,Absent,,,,,,Unique
+ATT0153,06-Dec-2026,EMP022,Manoj Iyer,Sales,Holiday,,,,,,Unique
+ATT0154,07-Dec-2026,EMP022,Manoj Iyer,Sales,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0155,01-Dec-2026,EMP023,Manoj Patel,Sales,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0156,02-Dec-2026,EMP023,Manoj Patel,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0157,03-Dec-2026,EMP023,Manoj Patel,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0158,04-Dec-2026,EMP023,Manoj Patel,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0159,05-Dec-2026,EMP023,Manoj Patel,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0160,06-Dec-2026,EMP023,Manoj Patel,Sales,Holiday,,,,,,Unique
+ATT0161,07-Dec-2026,EMP023,Manoj Patel,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0162,01-Dec-2026,EMP024,Pooja Verma,Human Resources,Leave,,,,,,Unique
+ATT0163,02-Dec-2026,EMP024,Pooja Verma,Human Resources,Leave,,,,,,Unique
+ATT0164,03-Dec-2026,EMP024,Pooja Verma,Human Resources,Leave,,,,,,Unique
+ATT0165,04-Dec-2026,EMP024,Pooja Verma,Human Resources,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0166,05-Dec-2026,EMP024,Pooja Verma,Human Resources,Absent,,,,,,Unique
+ATT0167,06-Dec-2026,EMP024,Pooja Verma,Human Resources,Holiday,,,,,,Unique
+ATT0168,07-Dec-2026,EMP024,Pooja Verma,Human Resources,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0169,01-Dec-2026,EMP025,Meena Nair,Human Resources,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0170,02-Dec-2026,EMP025,Meena Nair,Human Resources,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0171,03-Dec-2026,EMP025,Meena Nair,Human Resources,Leave,,,,,,Unique
+ATT0172,04-Dec-2026,EMP025,Meena Nair,Human Resources,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0173,05-Dec-2026,EMP025,Meena Nair,Human Resources,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0174,06-Dec-2026,EMP025,Meena Nair,Human Resources,Holiday,,,,,,Unique
+ATT0175,07-Dec-2026,EMP025,Meena Nair,Human Resources,Absent,,,,,,Unique
+ATT0176,01-Dec-2026,EMP026,Suresh Menon,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0177,02-Dec-2026,EMP026,Suresh Menon,Finance,Leave,,,,,,Unique
+ATT0178,03-Dec-2026,EMP026,Suresh Menon,Finance,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0179,04-Dec-2026,EMP026,Suresh Menon,Finance,Absent,,,,,,Unique
+ATT0180,05-Dec-2026,EMP026,Suresh Menon,Finance,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0181,06-Dec-2026,EMP026,Suresh Menon,Finance,Holiday,,,,,,Unique
+ATT0182,07-Dec-2026,EMP026,Suresh Menon,Finance,Absent,,,,,,Unique
+ATT0183,01-Dec-2026,EMP027,Nisha Sharma,Engineering,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0184,02-Dec-2026,EMP027,Nisha Sharma,Engineering,Leave,,,,,,Unique
+ATT0185,03-Dec-2026,EMP027,Nisha Sharma,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0186,04-Dec-2026,EMP027,Nisha Sharma,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0187,05-Dec-2026,EMP027,Nisha Sharma,Engineering,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0188,06-Dec-2026,EMP027,Nisha Sharma,Engineering,Holiday,,,,,,Unique
+ATT0189,07-Dec-2026,EMP027,Nisha Sharma,Engineering,Leave,,,,,,Unique
+ATT0190,01-Dec-2026,EMP028,Karthik Kumar,Sales,Absent,,,,,,Unique
+ATT0191,02-Dec-2026,EMP028,Karthik Kumar,Sales,Leave,,,,,,Unique
+ATT0192,03-Dec-2026,EMP028,Karthik Kumar,Sales,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0193,04-Dec-2026,EMP028,Karthik Kumar,Sales,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0194,05-Dec-2026,EMP028,Karthik Kumar,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0195,06-Dec-2026,EMP028,Karthik Kumar,Sales,Holiday,,,,,,Unique
+ATT0196,07-Dec-2026,EMP028,Karthik Kumar,Sales,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0197,01-Dec-2026,EMP029,Divya Patel,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0198,02-Dec-2026,EMP029,Divya Patel,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0199,03-Dec-2026,EMP029,Divya Patel,Engineering,Leave,,,,,,Unique
+ATT0200,04-Dec-2026,EMP029,Divya Patel,Engineering,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0201,05-Dec-2026,EMP029,Divya Patel,Engineering,Absent,,,,,,Unique
+ATT0202,06-Dec-2026,EMP029,Divya Patel,Engineering,Holiday,,,,,,Unique
+ATT0203,07-Dec-2026,EMP029,Divya Patel,Engineering,Leave,,,,,,Unique
+ATT0204,01-Dec-2026,EMP030,Rahul Nair,Sales,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0205,02-Dec-2026,EMP030,Rahul Nair,Sales,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0206,03-Dec-2026,EMP030,Rahul Nair,Sales,Absent,,,,,,Unique
+ATT0207,04-Dec-2026,EMP030,Rahul Nair,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0208,05-Dec-2026,EMP030,Rahul Nair,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0209,06-Dec-2026,EMP030,Rahul Nair,Sales,Holiday,,,,,,Unique
+ATT0210,07-Dec-2026,EMP030,Rahul Nair,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0211,01-Dec-2026,EMP031,Manoj Rao,Finance,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0212,02-Dec-2026,EMP031,Manoj Rao,Finance,Absent,,,,,,Unique
+ATT0213,03-Dec-2026,EMP031,Manoj Rao,Finance,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0214,04-Dec-2026,EMP031,Manoj Rao,Finance,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0215,05-Dec-2026,EMP031,Manoj Rao,Finance,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0216,06-Dec-2026,EMP031,Manoj Rao,Finance,Holiday,,,,,,Unique
+ATT0217,07-Dec-2026,EMP031,Manoj Rao,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0218,01-Dec-2026,EMP032,Nisha Nair,Marketing,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0219,02-Dec-2026,EMP032,Nisha Nair,Marketing,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0220,03-Dec-2026,EMP032,Nisha Nair,Marketing,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0221,04-Dec-2026,EMP032,Nisha Nair,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0222,05-Dec-2026,EMP032,Nisha Nair,Marketing,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0223,06-Dec-2026,EMP032,Nisha Nair,Marketing,Holiday,,,,,,Unique
+ATT0224,07-Dec-2026,EMP032,Nisha Nair,Marketing,Leave,,,,,,Unique
+ATT0225,01-Dec-2026,EMP033,Vikram Patel,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0226,02-Dec-2026,EMP033,Vikram Patel,Marketing,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0227,03-Dec-2026,EMP033,Vikram Patel,Marketing,Leave,,,,,,Unique
+ATT0228,04-Dec-2026,EMP033,Vikram Patel,Marketing,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0229,05-Dec-2026,EMP033,Vikram Patel,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0230,06-Dec-2026,EMP033,Vikram Patel,Marketing,Holiday,,,,,,Unique
+ATT0231,07-Dec-2026,EMP033,Vikram Patel,Marketing,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0232,01-Dec-2026,EMP034,Vikram Patel,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0233,02-Dec-2026,EMP034,Vikram Patel,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0234,03-Dec-2026,EMP034,Vikram Patel,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0235,04-Dec-2026,EMP034,Vikram Patel,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0236,05-Dec-2026,EMP034,Vikram Patel,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0237,06-Dec-2026,EMP034,Vikram Patel,Engineering,Holiday,,,,,,Unique
+ATT0238,07-Dec-2026,EMP034,Vikram Patel,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0239,01-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0240,02-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Absent,,,,,,Unique
+ATT0241,03-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0242,04-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0243,05-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0244,06-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Holiday,,,,,,Unique
+ATT0245,07-Dec-2026,EMP035,Keerthi Pillai,Human Resources,Absent,,,,,,Unique
+ATT0246,01-Dec-2026,EMP036,Asha Pillai,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0247,02-Dec-2026,EMP036,Asha Pillai,Marketing,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0248,03-Dec-2026,EMP036,Asha Pillai,Marketing,Leave,,,,,,Unique
+ATT0249,04-Dec-2026,EMP036,Asha Pillai,Marketing,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0250,05-Dec-2026,EMP036,Asha Pillai,Marketing,Leave,,,,,,Unique
+ATT0251,06-Dec-2026,EMP036,Asha Pillai,Marketing,Holiday,,,,,,Unique
+ATT0252,07-Dec-2026,EMP036,Asha Pillai,Marketing,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0253,01-Dec-2026,EMP037,Vikram Patel,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0254,02-Dec-2026,EMP037,Vikram Patel,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0255,03-Dec-2026,EMP037,Vikram Patel,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0256,04-Dec-2026,EMP037,Vikram Patel,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0257,05-Dec-2026,EMP037,Vikram Patel,Accounting,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0258,06-Dec-2026,EMP037,Vikram Patel,Accounting,Holiday,,,,,,Unique
+ATT0259,07-Dec-2026,EMP037,Vikram Patel,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0260,01-Dec-2026,EMP038,Nikhil Patel,Marketing,Absent,,,,,,Unique
+ATT0261,02-Dec-2026,EMP038,Nikhil Patel,Marketing,Absent,,,,,,Unique
+ATT0262,03-Dec-2026,EMP038,Nikhil Patel,Marketing,Leave,,,,,,Unique
+ATT0263,04-Dec-2026,EMP038,Nikhil Patel,Marketing,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0264,05-Dec-2026,EMP038,Nikhil Patel,Marketing,Leave,,,,,,Unique
+ATT0265,06-Dec-2026,EMP038,Nikhil Patel,Marketing,Holiday,,,,,,Unique
+ATT0266,07-Dec-2026,EMP038,Nikhil Patel,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0267,01-Dec-2026,EMP039,Swathi Pillai,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0268,02-Dec-2026,EMP039,Swathi Pillai,Marketing,Absent,,,,,,Unique
+ATT0269,03-Dec-2026,EMP039,Swathi Pillai,Marketing,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0270,04-Dec-2026,EMP039,Swathi Pillai,Marketing,Leave,,,,,,Unique
+ATT0271,05-Dec-2026,EMP039,Swathi Pillai,Marketing,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0272,06-Dec-2026,EMP039,Swathi Pillai,Marketing,Holiday,,,,,,Unique
+ATT0273,07-Dec-2026,EMP039,Swathi Pillai,Marketing,Absent,,,,,,Unique
+ATT0274,01-Dec-2026,EMP040,Asha Iyer,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0275,02-Dec-2026,EMP040,Asha Iyer,Engineering,Absent,,,,,,Unique
+ATT0276,03-Dec-2026,EMP040,Asha Iyer,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0277,04-Dec-2026,EMP040,Asha Iyer,Engineering,Absent,,,,,,Unique
+ATT0278,05-Dec-2026,EMP040,Asha Iyer,Engineering,Absent,,,,,,Unique
+ATT0279,06-Dec-2026,EMP040,Asha Iyer,Engineering,Holiday,,,,,,Unique
+ATT0280,07-Dec-2026,EMP040,Asha Iyer,Engineering,Absent,,,,,,Unique
+ATT0281,01-Dec-2026,EMP041,Divya Iyer,Accounting,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0282,02-Dec-2026,EMP041,Divya Iyer,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0283,03-Dec-2026,EMP041,Divya Iyer,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0284,04-Dec-2026,EMP041,Divya Iyer,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0285,05-Dec-2026,EMP041,Divya Iyer,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0286,06-Dec-2026,EMP041,Divya Iyer,Accounting,Holiday,,,,,,Unique
+ATT0287,07-Dec-2026,EMP041,Divya Iyer,Accounting,Leave,,,,,,Unique
+ATT0288,01-Dec-2026,EMP042,Deepa Pillai,Sales,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0289,02-Dec-2026,EMP042,Deepa Pillai,Sales,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0290,03-Dec-2026,EMP042,Deepa Pillai,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0291,04-Dec-2026,EMP042,Deepa Pillai,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0292,05-Dec-2026,EMP042,Deepa Pillai,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0293,06-Dec-2026,EMP042,Deepa Pillai,Sales,Holiday,,,,,,Unique
+ATT0294,07-Dec-2026,EMP042,Deepa Pillai,Sales,Absent,,,,,,Unique
+ATT0295,01-Dec-2026,EMP043,Arun Sharma,IT,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0296,02-Dec-2026,EMP043,Arun Sharma,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0297,03-Dec-2026,EMP043,Arun Sharma,IT,Leave,,,,,,Unique
+ATT0298,04-Dec-2026,EMP043,Arun Sharma,IT,Absent,,,,,,Unique
+ATT0299,05-Dec-2026,EMP043,Arun Sharma,IT,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0300,06-Dec-2026,EMP043,Arun Sharma,IT,Holiday,,,,,,Unique
+ATT0301,07-Dec-2026,EMP043,Arun Sharma,IT,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0302,01-Dec-2026,EMP044,Ishita Singh,Marketing,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0303,02-Dec-2026,EMP044,Ishita Singh,Marketing,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0304,03-Dec-2026,EMP044,Ishita Singh,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0305,04-Dec-2026,EMP044,Ishita Singh,Marketing,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0306,05-Dec-2026,EMP044,Ishita Singh,Marketing,Absent,,,,,,Unique
+ATT0307,06-Dec-2026,EMP044,Ishita Singh,Marketing,Holiday,,,,,,Unique
+ATT0308,07-Dec-2026,EMP044,Ishita Singh,Marketing,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0309,01-Dec-2026,EMP045,Sneha Iyer,Finance,Absent,,,,,,Unique
+ATT0310,02-Dec-2026,EMP045,Sneha Iyer,Finance,Leave,,,,,,Unique
+ATT0311,03-Dec-2026,EMP045,Sneha Iyer,Finance,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0312,04-Dec-2026,EMP045,Sneha Iyer,Finance,Absent,,,,,,Unique
+ATT0313,05-Dec-2026,EMP045,Sneha Iyer,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0314,06-Dec-2026,EMP045,Sneha Iyer,Finance,Holiday,,,,,,Unique
+ATT0315,07-Dec-2026,EMP045,Sneha Iyer,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0316,01-Dec-2026,EMP046,Mohan Rao,Engineering,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0317,02-Dec-2026,EMP046,Mohan Rao,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0318,03-Dec-2026,EMP046,Mohan Rao,Engineering,Absent,,,,,,Unique
+ATT0319,04-Dec-2026,EMP046,Mohan Rao,Engineering,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0320,05-Dec-2026,EMP046,Mohan Rao,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0321,06-Dec-2026,EMP046,Mohan Rao,Engineering,Holiday,,,,,,Unique
+ATT0322,07-Dec-2026,EMP046,Mohan Rao,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0323,01-Dec-2026,EMP047,Rahul Nair,Accounting,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0324,02-Dec-2026,EMP047,Rahul Nair,Accounting,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0325,03-Dec-2026,EMP047,Rahul Nair,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0326,04-Dec-2026,EMP047,Rahul Nair,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0327,05-Dec-2026,EMP047,Rahul Nair,Accounting,Leave,,,,,,Unique
+ATT0328,06-Dec-2026,EMP047,Rahul Nair,Accounting,Holiday,,,,,,Unique
+ATT0329,07-Dec-2026,EMP047,Rahul Nair,Accounting,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0330,01-Dec-2026,EMP048,Riya Menon,Finance,Leave,,,,,,Unique
+ATT0331,02-Dec-2026,EMP048,Riya Menon,Finance,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0332,03-Dec-2026,EMP048,Riya Menon,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0333,04-Dec-2026,EMP048,Riya Menon,Finance,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0334,05-Dec-2026,EMP048,Riya Menon,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0335,06-Dec-2026,EMP048,Riya Menon,Finance,Holiday,,,,,,Unique
+ATT0336,07-Dec-2026,EMP048,Riya Menon,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0337,01-Dec-2026,EMP049,Deepa Menon,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0338,02-Dec-2026,EMP049,Deepa Menon,Marketing,Leave,,,,,,Unique
+ATT0339,03-Dec-2026,EMP049,Deepa Menon,Marketing,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0340,04-Dec-2026,EMP049,Deepa Menon,Marketing,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0341,05-Dec-2026,EMP049,Deepa Menon,Marketing,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0342,06-Dec-2026,EMP049,Deepa Menon,Marketing,Holiday,,,,,,Unique
+ATT0343,07-Dec-2026,EMP049,Deepa Menon,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0344,01-Dec-2026,EMP050,Keerthi Gupta,Sales,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0345,02-Dec-2026,EMP050,Keerthi Gupta,Sales,Leave,,,,,,Unique
+ATT0346,03-Dec-2026,EMP050,Keerthi Gupta,Sales,Leave,,,,,,Unique
+ATT0347,04-Dec-2026,EMP050,Keerthi Gupta,Sales,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0348,05-Dec-2026,EMP050,Keerthi Gupta,Sales,Leave,,,,,,Unique
+ATT0349,06-Dec-2026,EMP050,Keerthi Gupta,Sales,Holiday,,,,,,Unique
+ATT0350,07-Dec-2026,EMP050,Keerthi Gupta,Sales,Leave,,,,,,Unique
+ATT0351,01-Dec-2026,EMP051,Deepa Singh,Finance,Absent,,,,,,Unique
+ATT0352,02-Dec-2026,EMP051,Deepa Singh,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0353,03-Dec-2026,EMP051,Deepa Singh,Finance,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0354,04-Dec-2026,EMP051,Deepa Singh,Finance,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0355,05-Dec-2026,EMP051,Deepa Singh,Finance,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0356,06-Dec-2026,EMP051,Deepa Singh,Finance,Holiday,,,,,,Unique
+ATT0357,07-Dec-2026,EMP051,Deepa Singh,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0358,01-Dec-2026,EMP052,Aditya Nair,Accounting,Absent,,,,,,Unique
+ATT0359,02-Dec-2026,EMP052,Aditya Nair,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0360,03-Dec-2026,EMP052,Aditya Nair,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0361,04-Dec-2026,EMP052,Aditya Nair,Accounting,Leave,,,,,,Unique
+ATT0362,05-Dec-2026,EMP052,Aditya Nair,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0363,06-Dec-2026,EMP052,Aditya Nair,Accounting,Holiday,,,,,,Unique
+ATT0364,07-Dec-2026,EMP052,Aditya Nair,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0365,01-Dec-2026,EMP053,Rahul Rao,Sales,Absent,,,,,,Unique
+ATT0366,02-Dec-2026,EMP053,Rahul Rao,Sales,Leave,,,,,,Unique
+ATT0367,03-Dec-2026,EMP053,Rahul Rao,Sales,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0368,04-Dec-2026,EMP053,Rahul Rao,Sales,Leave,,,,,,Unique
+ATT0369,05-Dec-2026,EMP053,Rahul Rao,Sales,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0370,06-Dec-2026,EMP053,Rahul Rao,Sales,Holiday,,,,,,Unique
+ATT0371,07-Dec-2026,EMP053,Rahul Rao,Sales,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0372,01-Dec-2026,EMP054,Kavya Singh,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0373,02-Dec-2026,EMP054,Kavya Singh,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0374,03-Dec-2026,EMP054,Kavya Singh,Finance,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0375,04-Dec-2026,EMP054,Kavya Singh,Finance,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0376,05-Dec-2026,EMP054,Kavya Singh,Finance,Absent,,,,,,Unique
+ATT0377,06-Dec-2026,EMP054,Kavya Singh,Finance,Holiday,,,,,,Unique
+ATT0378,07-Dec-2026,EMP054,Kavya Singh,Finance,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0379,01-Dec-2026,EMP055,Sneha Gupta,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0380,02-Dec-2026,EMP055,Sneha Gupta,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0381,03-Dec-2026,EMP055,Sneha Gupta,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0382,04-Dec-2026,EMP055,Sneha Gupta,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0383,05-Dec-2026,EMP055,Sneha Gupta,Finance,Absent,,,,,,Unique
+ATT0384,06-Dec-2026,EMP055,Sneha Gupta,Finance,Holiday,,,,,,Unique
+ATT0385,07-Dec-2026,EMP055,Sneha Gupta,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0386,01-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Absent,,,,,,Unique
+ATT0387,02-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0388,03-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0389,04-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0390,05-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0391,06-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Holiday,,,,,,Unique
+ATT0392,07-Dec-2026,EMP056,Sanjay Reddy,Human Resources,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0393,01-Dec-2026,EMP057,Mohan Sharma,IT,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0394,02-Dec-2026,EMP057,Mohan Sharma,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0395,03-Dec-2026,EMP057,Mohan Sharma,IT,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0396,04-Dec-2026,EMP057,Mohan Sharma,IT,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0397,05-Dec-2026,EMP057,Mohan Sharma,IT,Absent,,,,,,Unique
+ATT0398,06-Dec-2026,EMP057,Mohan Sharma,IT,Holiday,,,,,,Unique
+ATT0399,07-Dec-2026,EMP057,Mohan Sharma,IT,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0400,01-Dec-2026,EMP058,Ananya Gupta,Human Resources,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0401,02-Dec-2026,EMP058,Ananya Gupta,Human Resources,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0402,03-Dec-2026,EMP058,Ananya Gupta,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0403,04-Dec-2026,EMP058,Ananya Gupta,Human Resources,Absent,,,,,,Unique
+ATT0404,05-Dec-2026,EMP058,Ananya Gupta,Human Resources,Absent,,,,,,Unique
+ATT0405,06-Dec-2026,EMP058,Ananya Gupta,Human Resources,Holiday,,,,,,Unique
+ATT0406,07-Dec-2026,EMP058,Ananya Gupta,Human Resources,Leave,,,,,,Unique
+ATT0407,01-Dec-2026,EMP059,Sanjay Menon,Human Resources,Absent,,,,,,Unique
+ATT0408,02-Dec-2026,EMP059,Sanjay Menon,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0409,03-Dec-2026,EMP059,Sanjay Menon,Human Resources,Absent,,,,,,Unique
+ATT0410,04-Dec-2026,EMP059,Sanjay Menon,Human Resources,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0411,05-Dec-2026,EMP059,Sanjay Menon,Human Resources,Leave,,,,,,Unique
+ATT0412,06-Dec-2026,EMP059,Sanjay Menon,Human Resources,Holiday,,,,,,Unique
+ATT0413,07-Dec-2026,EMP059,Sanjay Menon,Human Resources,Absent,,,,,,Unique
+ATT0414,01-Dec-2026,EMP060,Kavya Verma,Human Resources,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0415,02-Dec-2026,EMP060,Kavya Verma,Human Resources,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0416,03-Dec-2026,EMP060,Kavya Verma,Human Resources,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0417,04-Dec-2026,EMP060,Kavya Verma,Human Resources,Absent,,,,,,Unique
+ATT0418,05-Dec-2026,EMP060,Kavya Verma,Human Resources,Leave,,,,,,Unique
+ATT0419,06-Dec-2026,EMP060,Kavya Verma,Human Resources,Holiday,,,,,,Unique
+ATT0420,07-Dec-2026,EMP060,Kavya Verma,Human Resources,Absent,,,,,,Unique
+ATT0421,01-Dec-2026,EMP061,Asha Reddy,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0422,02-Dec-2026,EMP061,Asha Reddy,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0423,03-Dec-2026,EMP061,Asha Reddy,Engineering,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0424,04-Dec-2026,EMP061,Asha Reddy,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0425,05-Dec-2026,EMP061,Asha Reddy,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0426,06-Dec-2026,EMP061,Asha Reddy,Engineering,Holiday,,,,,,Unique
+ATT0427,07-Dec-2026,EMP061,Asha Reddy,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0428,01-Dec-2026,EMP062,Rahul Sharma,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0429,02-Dec-2026,EMP062,Rahul Sharma,Finance,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0430,03-Dec-2026,EMP062,Rahul Sharma,Finance,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0431,04-Dec-2026,EMP062,Rahul Sharma,Finance,Leave,,,,,,Unique
+ATT0432,05-Dec-2026,EMP062,Rahul Sharma,Finance,Leave,,,,,,Unique
+ATT0433,06-Dec-2026,EMP062,Rahul Sharma,Finance,Holiday,,,,,,Unique
+ATT0434,07-Dec-2026,EMP062,Rahul Sharma,Finance,Leave,,,,,,Unique
+ATT0435,01-Dec-2026,EMP063,Priya Nair,Engineering,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0436,02-Dec-2026,EMP063,Priya Nair,Engineering,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0437,03-Dec-2026,EMP063,Priya Nair,Engineering,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0438,04-Dec-2026,EMP063,Priya Nair,Engineering,Absent,,,,,,Unique
+ATT0439,05-Dec-2026,EMP063,Priya Nair,Engineering,Absent,,,,,,Unique
+ATT0440,06-Dec-2026,EMP063,Priya Nair,Engineering,Holiday,,,,,,Unique
+ATT0441,07-Dec-2026,EMP063,Priya Nair,Engineering,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0442,01-Dec-2026,EMP064,Pranav Pillai,Sales,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0443,02-Dec-2026,EMP064,Pranav Pillai,Sales,Leave,,,,,,Unique
+ATT0444,03-Dec-2026,EMP064,Pranav Pillai,Sales,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0445,04-Dec-2026,EMP064,Pranav Pillai,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0446,05-Dec-2026,EMP064,Pranav Pillai,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0447,06-Dec-2026,EMP064,Pranav Pillai,Sales,Holiday,,,,,,Unique
+ATT0448,07-Dec-2026,EMP064,Pranav Pillai,Sales,Leave,,,,,,Unique
+ATT0449,01-Dec-2026,EMP065,Sanjay Rao,Human Resources,Leave,,,,,,Unique
+ATT0450,02-Dec-2026,EMP065,Sanjay Rao,Human Resources,Absent,,,,,,Unique
+ATT0451,03-Dec-2026,EMP065,Sanjay Rao,Human Resources,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0452,04-Dec-2026,EMP065,Sanjay Rao,Human Resources,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0453,05-Dec-2026,EMP065,Sanjay Rao,Human Resources,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0454,06-Dec-2026,EMP065,Sanjay Rao,Human Resources,Holiday,,,,,,Unique
+ATT0455,07-Dec-2026,EMP065,Sanjay Rao,Human Resources,Leave,,,,,,Unique
+ATT0456,01-Dec-2026,EMP066,Ajay Reddy,IT,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0457,02-Dec-2026,EMP066,Ajay Reddy,IT,Leave,,,,,,Unique
+ATT0458,03-Dec-2026,EMP066,Ajay Reddy,IT,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0459,04-Dec-2026,EMP066,Ajay Reddy,IT,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0460,05-Dec-2026,EMP066,Ajay Reddy,IT,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0461,06-Dec-2026,EMP066,Ajay Reddy,IT,Holiday,,,,,,Unique
+ATT0462,07-Dec-2026,EMP066,Ajay Reddy,IT,Absent,,,,,,Unique
+ATT0463,01-Dec-2026,EMP067,Keerthi Menon,Marketing,Absent,,,,,,Unique
+ATT0464,02-Dec-2026,EMP067,Keerthi Menon,Marketing,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0465,03-Dec-2026,EMP067,Keerthi Menon,Marketing,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0466,04-Dec-2026,EMP067,Keerthi Menon,Marketing,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0467,05-Dec-2026,EMP067,Keerthi Menon,Marketing,Absent,,,,,,Unique
+ATT0468,06-Dec-2026,EMP067,Keerthi Menon,Marketing,Holiday,,,,,,Unique
+ATT0469,07-Dec-2026,EMP067,Keerthi Menon,Marketing,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0470,01-Dec-2026,EMP068,Rohan Verma,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0471,02-Dec-2026,EMP068,Rohan Verma,Sales,Leave,,,,,,Unique
+ATT0472,03-Dec-2026,EMP068,Rohan Verma,Sales,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0473,04-Dec-2026,EMP068,Rohan Verma,Sales,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0474,05-Dec-2026,EMP068,Rohan Verma,Sales,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0475,06-Dec-2026,EMP068,Rohan Verma,Sales,Holiday,,,,,,Unique
+ATT0476,07-Dec-2026,EMP068,Rohan Verma,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0477,01-Dec-2026,EMP069,Divya Iyer,Accounting,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0478,02-Dec-2026,EMP069,Divya Iyer,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0479,03-Dec-2026,EMP069,Divya Iyer,Accounting,Absent,,,,,,Unique
+ATT0480,04-Dec-2026,EMP069,Divya Iyer,Accounting,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0481,05-Dec-2026,EMP069,Divya Iyer,Accounting,Leave,,,,,,Unique
+ATT0482,06-Dec-2026,EMP069,Divya Iyer,Accounting,Holiday,,,,,,Unique
+ATT0483,07-Dec-2026,EMP069,Divya Iyer,Accounting,Absent,,,,,,Unique
+ATT0484,01-Dec-2026,EMP070,Nisha Verma,Accounting,Absent,,,,,,Unique
+ATT0485,02-Dec-2026,EMP070,Nisha Verma,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0486,03-Dec-2026,EMP070,Nisha Verma,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0487,04-Dec-2026,EMP070,Nisha Verma,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0488,05-Dec-2026,EMP070,Nisha Verma,Accounting,Leave,,,,,,Unique
+ATT0489,06-Dec-2026,EMP070,Nisha Verma,Accounting,Holiday,,,,,,Unique
+ATT0490,07-Dec-2026,EMP070,Nisha Verma,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0491,01-Dec-2026,EMP071,Pooja Sharma,Accounting,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0492,02-Dec-2026,EMP071,Pooja Sharma,Accounting,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0493,03-Dec-2026,EMP071,Pooja Sharma,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0494,04-Dec-2026,EMP071,Pooja Sharma,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0495,05-Dec-2026,EMP071,Pooja Sharma,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0496,06-Dec-2026,EMP071,Pooja Sharma,Accounting,Holiday,,,,,,Unique
+ATT0497,07-Dec-2026,EMP071,Pooja Sharma,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0498,01-Dec-2026,EMP072,Priya Rao,Accounting,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0499,02-Dec-2026,EMP072,Priya Rao,Accounting,Leave,,,,,,Unique
+ATT0500,03-Dec-2026,EMP072,Priya Rao,Accounting,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0501,04-Dec-2026,EMP072,Priya Rao,Accounting,Leave,,,,,,Unique
+ATT0502,05-Dec-2026,EMP072,Priya Rao,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0503,06-Dec-2026,EMP072,Priya Rao,Accounting,Holiday,,,,,,Unique
+ATT0504,07-Dec-2026,EMP072,Priya Rao,Accounting,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0505,01-Dec-2026,EMP073,Logesh Nair,Engineering,Leave,,,,,,Unique
+ATT0506,02-Dec-2026,EMP073,Logesh Nair,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0507,03-Dec-2026,EMP073,Logesh Nair,Engineering,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0508,04-Dec-2026,EMP073,Logesh Nair,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0509,05-Dec-2026,EMP073,Logesh Nair,Engineering,Absent,,,,,,Unique
+ATT0510,06-Dec-2026,EMP073,Logesh Nair,Engineering,Holiday,,,,,,Unique
+ATT0511,07-Dec-2026,EMP073,Logesh Nair,Engineering,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0512,01-Dec-2026,EMP074,Divya Patel,Finance,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0513,02-Dec-2026,EMP074,Divya Patel,Finance,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0514,03-Dec-2026,EMP074,Divya Patel,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0515,04-Dec-2026,EMP074,Divya Patel,Finance,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0516,05-Dec-2026,EMP074,Divya Patel,Finance,Absent,,,,,,Unique
+ATT0517,06-Dec-2026,EMP074,Divya Patel,Finance,Holiday,,,,,,Unique
+ATT0518,07-Dec-2026,EMP074,Divya Patel,Finance,Absent,,,,,,Unique
+ATT0519,01-Dec-2026,EMP075,Priya Pillai,Finance,Leave,,,,,,Unique
+ATT0520,02-Dec-2026,EMP075,Priya Pillai,Finance,Absent,,,,,,Unique
+ATT0521,03-Dec-2026,EMP075,Priya Pillai,Finance,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0522,04-Dec-2026,EMP075,Priya Pillai,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0523,05-Dec-2026,EMP075,Priya Pillai,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0524,06-Dec-2026,EMP075,Priya Pillai,Finance,Holiday,,,,,,Unique
+ATT0525,07-Dec-2026,EMP075,Priya Pillai,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0526,01-Dec-2026,EMP076,Asha Kumar,Sales,Leave,,,,,,Unique
+ATT0527,02-Dec-2026,EMP076,Asha Kumar,Sales,Leave,,,,,,Unique
+ATT0528,03-Dec-2026,EMP076,Asha Kumar,Sales,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0529,04-Dec-2026,EMP076,Asha Kumar,Sales,Absent,,,,,,Unique
+ATT0530,05-Dec-2026,EMP076,Asha Kumar,Sales,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0531,06-Dec-2026,EMP076,Asha Kumar,Sales,Holiday,,,,,,Unique
+ATT0532,07-Dec-2026,EMP076,Asha Kumar,Sales,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0533,01-Dec-2026,EMP077,Rohan Singh,Sales,Absent,,,,,,Unique
+ATT0534,02-Dec-2026,EMP077,Rohan Singh,Sales,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0535,03-Dec-2026,EMP077,Rohan Singh,Sales,Leave,,,,,,Unique
+ATT0536,04-Dec-2026,EMP077,Rohan Singh,Sales,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0537,05-Dec-2026,EMP077,Rohan Singh,Sales,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0538,06-Dec-2026,EMP077,Rohan Singh,Sales,Holiday,,,,,,Unique
+ATT0539,07-Dec-2026,EMP077,Rohan Singh,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0540,01-Dec-2026,EMP078,Priya Patel,IT,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0541,02-Dec-2026,EMP078,Priya Patel,IT,Absent,,,,,,Unique
+ATT0542,03-Dec-2026,EMP078,Priya Patel,IT,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0543,04-Dec-2026,EMP078,Priya Patel,IT,Leave,,,,,,Unique
+ATT0544,05-Dec-2026,EMP078,Priya Patel,IT,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0545,06-Dec-2026,EMP078,Priya Patel,IT,Holiday,,,,,,Unique
+ATT0546,07-Dec-2026,EMP078,Priya Patel,IT,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0547,01-Dec-2026,EMP079,Nisha Singh,Human Resources,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0548,02-Dec-2026,EMP079,Nisha Singh,Human Resources,Absent,,,,,,Unique
+ATT0549,03-Dec-2026,EMP079,Nisha Singh,Human Resources,Absent,,,,,,Unique
+ATT0550,04-Dec-2026,EMP079,Nisha Singh,Human Resources,Leave,,,,,,Unique
+ATT0551,05-Dec-2026,EMP079,Nisha Singh,Human Resources,Leave,,,,,,Unique
+ATT0552,06-Dec-2026,EMP079,Nisha Singh,Human Resources,Holiday,,,,,,Unique
+ATT0553,07-Dec-2026,EMP079,Nisha Singh,Human Resources,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0554,01-Dec-2026,EMP080,Divya Singh,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0555,02-Dec-2026,EMP080,Divya Singh,Human Resources,Absent,,,,,,Unique
+ATT0556,03-Dec-2026,EMP080,Divya Singh,Human Resources,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0557,04-Dec-2026,EMP080,Divya Singh,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0558,05-Dec-2026,EMP080,Divya Singh,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0559,06-Dec-2026,EMP080,Divya Singh,Human Resources,Holiday,,,,,,Unique
+ATT0560,07-Dec-2026,EMP080,Divya Singh,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0561,01-Dec-2026,EMP081,Ishita Iyer,IT,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0562,02-Dec-2026,EMP081,Ishita Iyer,IT,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0563,03-Dec-2026,EMP081,Ishita Iyer,IT,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0564,04-Dec-2026,EMP081,Ishita Iyer,IT,Leave,,,,,,Unique
+ATT0565,05-Dec-2026,EMP081,Ishita Iyer,IT,Leave,,,,,,Unique
+ATT0566,06-Dec-2026,EMP081,Ishita Iyer,IT,Holiday,,,,,,Unique
+ATT0567,07-Dec-2026,EMP081,Ishita Iyer,IT,Absent,,,,,,Unique
+ATT0568,01-Dec-2026,EMP082,Ananya Nair,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0569,02-Dec-2026,EMP082,Ananya Nair,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0570,03-Dec-2026,EMP082,Ananya Nair,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0571,04-Dec-2026,EMP082,Ananya Nair,Accounting,Leave,,,,,,Unique
+ATT0572,05-Dec-2026,EMP082,Ananya Nair,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0573,06-Dec-2026,EMP082,Ananya Nair,Accounting,Holiday,,,,,,Unique
+ATT0574,07-Dec-2026,EMP082,Ananya Nair,Accounting,Leave,,,,,,Unique
+ATT0575,01-Dec-2026,EMP083,Meena Pillai,Engineering,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0576,02-Dec-2026,EMP083,Meena Pillai,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0577,03-Dec-2026,EMP083,Meena Pillai,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0578,04-Dec-2026,EMP083,Meena Pillai,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0579,05-Dec-2026,EMP083,Meena Pillai,Engineering,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0580,06-Dec-2026,EMP083,Meena Pillai,Engineering,Holiday,,,,,,Unique
+ATT0581,07-Dec-2026,EMP083,Meena Pillai,Engineering,Absent,,,,,,Unique
+ATT0582,01-Dec-2026,EMP084,Suresh Kumar,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0583,02-Dec-2026,EMP084,Suresh Kumar,Human Resources,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0584,03-Dec-2026,EMP084,Suresh Kumar,Human Resources,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0585,04-Dec-2026,EMP084,Suresh Kumar,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0586,05-Dec-2026,EMP084,Suresh Kumar,Human Resources,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0587,06-Dec-2026,EMP084,Suresh Kumar,Human Resources,Holiday,,,,,,Unique
+ATT0588,07-Dec-2026,EMP084,Suresh Kumar,Human Resources,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0589,01-Dec-2026,EMP085,Aditya Sharma,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0590,02-Dec-2026,EMP085,Aditya Sharma,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0591,03-Dec-2026,EMP085,Aditya Sharma,Finance,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0592,04-Dec-2026,EMP085,Aditya Sharma,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0593,05-Dec-2026,EMP085,Aditya Sharma,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0594,06-Dec-2026,EMP085,Aditya Sharma,Finance,Holiday,,,,,,Unique
+ATT0595,07-Dec-2026,EMP085,Aditya Sharma,Finance,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0596,01-Dec-2026,EMP086,Nisha Singh,Finance,Absent,,,,,,Unique
+ATT0597,02-Dec-2026,EMP086,Nisha Singh,Finance,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0598,03-Dec-2026,EMP086,Nisha Singh,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0599,04-Dec-2026,EMP086,Nisha Singh,Finance,Absent,,,,,,Unique
+ATT0600,05-Dec-2026,EMP086,Nisha Singh,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0601,06-Dec-2026,EMP086,Nisha Singh,Finance,Holiday,,,,,,Unique
+ATT0602,07-Dec-2026,EMP086,Nisha Singh,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0603,01-Dec-2026,EMP087,Varun Patel,IT,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0604,02-Dec-2026,EMP087,Varun Patel,IT,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0605,03-Dec-2026,EMP087,Varun Patel,IT,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0606,04-Dec-2026,EMP087,Varun Patel,IT,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0607,05-Dec-2026,EMP087,Varun Patel,IT,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0608,06-Dec-2026,EMP087,Varun Patel,IT,Holiday,,,,,,Unique
+ATT0609,07-Dec-2026,EMP087,Varun Patel,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0610,01-Dec-2026,EMP088,Aditya Kumar,IT,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0611,02-Dec-2026,EMP088,Aditya Kumar,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0612,03-Dec-2026,EMP088,Aditya Kumar,IT,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0613,04-Dec-2026,EMP088,Aditya Kumar,IT,Absent,,,,,,Unique
+ATT0614,05-Dec-2026,EMP088,Aditya Kumar,IT,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0615,06-Dec-2026,EMP088,Aditya Kumar,IT,Holiday,,,,,,Unique
+ATT0616,07-Dec-2026,EMP088,Aditya Kumar,IT,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0617,01-Dec-2026,EMP089,Kavya Patel,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0618,02-Dec-2026,EMP089,Kavya Patel,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0619,03-Dec-2026,EMP089,Kavya Patel,Engineering,Leave,,,,,,Unique
+ATT0620,04-Dec-2026,EMP089,Kavya Patel,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0621,05-Dec-2026,EMP089,Kavya Patel,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0622,06-Dec-2026,EMP089,Kavya Patel,Engineering,Holiday,,,,,,Unique
+ATT0623,07-Dec-2026,EMP089,Kavya Patel,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0624,01-Dec-2026,EMP090,Priya Singh,Accounting,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0625,02-Dec-2026,EMP090,Priya Singh,Accounting,Absent,,,,,,Unique
+ATT0626,03-Dec-2026,EMP090,Priya Singh,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0627,04-Dec-2026,EMP090,Priya Singh,Accounting,Absent,,,,,,Unique
+ATT0628,05-Dec-2026,EMP090,Priya Singh,Accounting,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0629,06-Dec-2026,EMP090,Priya Singh,Accounting,Holiday,,,,,,Unique
+ATT0630,07-Dec-2026,EMP090,Priya Singh,Accounting,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0631,01-Dec-2026,EMP091,Sneha Verma,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0632,02-Dec-2026,EMP091,Sneha Verma,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0633,03-Dec-2026,EMP091,Sneha Verma,Marketing,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0634,04-Dec-2026,EMP091,Sneha Verma,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0635,05-Dec-2026,EMP091,Sneha Verma,Marketing,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0636,06-Dec-2026,EMP091,Sneha Verma,Marketing,Holiday,,,,,,Unique
+ATT0637,07-Dec-2026,EMP091,Sneha Verma,Marketing,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0638,01-Dec-2026,EMP092,Mohan Menon,Finance,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0639,02-Dec-2026,EMP092,Mohan Menon,Finance,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0640,03-Dec-2026,EMP092,Mohan Menon,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0641,04-Dec-2026,EMP092,Mohan Menon,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0642,05-Dec-2026,EMP092,Mohan Menon,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0643,06-Dec-2026,EMP092,Mohan Menon,Finance,Holiday,,,,,,Unique
+ATT0644,07-Dec-2026,EMP092,Mohan Menon,Finance,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0645,01-Dec-2026,EMP093,Logesh Reddy,Engineering,Absent,,,,,,Unique
+ATT0646,02-Dec-2026,EMP093,Logesh Reddy,Engineering,Leave,,,,,,Unique
+ATT0647,03-Dec-2026,EMP093,Logesh Reddy,Engineering,Leave,,,,,,Unique
+ATT0648,04-Dec-2026,EMP093,Logesh Reddy,Engineering,Leave,,,,,,Unique
+ATT0649,05-Dec-2026,EMP093,Logesh Reddy,Engineering,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0650,06-Dec-2026,EMP093,Logesh Reddy,Engineering,Holiday,,,,,,Unique
+ATT0651,07-Dec-2026,EMP093,Logesh Reddy,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0652,01-Dec-2026,EMP094,Mohan Nair,Human Resources,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0653,02-Dec-2026,EMP094,Mohan Nair,Human Resources,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0654,03-Dec-2026,EMP094,Mohan Nair,Human Resources,Absent,,,,,,Unique
+ATT0655,04-Dec-2026,EMP094,Mohan Nair,Human Resources,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0656,05-Dec-2026,EMP094,Mohan Nair,Human Resources,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0657,06-Dec-2026,EMP094,Mohan Nair,Human Resources,Holiday,,,,,,Unique
+ATT0658,07-Dec-2026,EMP094,Mohan Nair,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0659,01-Dec-2026,EMP095,Mohan Sharma,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0660,02-Dec-2026,EMP095,Mohan Sharma,Marketing,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0661,03-Dec-2026,EMP095,Mohan Sharma,Marketing,Absent,,,,,,Unique
+ATT0662,04-Dec-2026,EMP095,Mohan Sharma,Marketing,Absent,,,,,,Unique
+ATT0663,05-Dec-2026,EMP095,Mohan Sharma,Marketing,Leave,,,,,,Unique
+ATT0664,06-Dec-2026,EMP095,Mohan Sharma,Marketing,Holiday,,,,,,Unique
+ATT0665,07-Dec-2026,EMP095,Mohan Sharma,Marketing,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0666,01-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0667,02-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Leave,,,,,,Unique
+ATT0668,03-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0669,04-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0670,05-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Leave,,,,,,Unique
+ATT0671,06-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Holiday,,,,,,Unique
+ATT0672,07-Dec-2026,EMP096,Keerthi Kumar,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0673,01-Dec-2026,EMP097,Pranav Reddy,Sales,Absent,,,,,,Unique
+ATT0674,02-Dec-2026,EMP097,Pranav Reddy,Sales,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0675,03-Dec-2026,EMP097,Pranav Reddy,Sales,Leave,,,,,,Unique
+ATT0676,04-Dec-2026,EMP097,Pranav Reddy,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0677,05-Dec-2026,EMP097,Pranav Reddy,Sales,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0678,06-Dec-2026,EMP097,Pranav Reddy,Sales,Holiday,,,,,,Unique
+ATT0679,07-Dec-2026,EMP097,Pranav Reddy,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0680,01-Dec-2026,EMP098,Karthik Patel,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0681,02-Dec-2026,EMP098,Karthik Patel,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0682,03-Dec-2026,EMP098,Karthik Patel,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0683,04-Dec-2026,EMP098,Karthik Patel,Accounting,Leave,,,,,,Unique
+ATT0684,05-Dec-2026,EMP098,Karthik Patel,Accounting,Leave,,,,,,Unique
+ATT0685,06-Dec-2026,EMP098,Karthik Patel,Accounting,Holiday,,,,,,Unique
+ATT0686,07-Dec-2026,EMP098,Karthik Patel,Accounting,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0687,01-Dec-2026,EMP099,Keerthi Sharma,Engineering,Absent,,,,,,Unique
+ATT0688,02-Dec-2026,EMP099,Keerthi Sharma,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0689,03-Dec-2026,EMP099,Keerthi Sharma,Engineering,Absent,,,,,,Unique
+ATT0690,04-Dec-2026,EMP099,Keerthi Sharma,Engineering,Absent,,,,,,Unique
+ATT0691,05-Dec-2026,EMP099,Keerthi Sharma,Engineering,Absent,,,,,,Unique
+ATT0692,06-Dec-2026,EMP099,Keerthi Sharma,Engineering,Holiday,,,,,,Unique
+ATT0693,07-Dec-2026,EMP099,Keerthi Sharma,Engineering,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0694,01-Dec-2026,EMP100,Sanjay Kumar,Engineering,Leave,,,,,,Unique
+ATT0695,02-Dec-2026,EMP100,Sanjay Kumar,Engineering,Absent,,,,,,Unique
+ATT0696,03-Dec-2026,EMP100,Sanjay Kumar,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0697,04-Dec-2026,EMP100,Sanjay Kumar,Engineering,Absent,,,,,,Unique
+ATT0698,05-Dec-2026,EMP100,Sanjay Kumar,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0699,06-Dec-2026,EMP100,Sanjay Kumar,Engineering,Holiday,,,,,,Unique
+ATT0700,07-Dec-2026,EMP100,Sanjay Kumar,Engineering,Absent,,,,,,Unique
+ATT0701,01-Dec-2026,EMP101,Ajay Reddy,Human Resources,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0702,02-Dec-2026,EMP101,Ajay Reddy,Human Resources,Leave,,,,,,Unique
+ATT0703,03-Dec-2026,EMP101,Ajay Reddy,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0704,04-Dec-2026,EMP101,Ajay Reddy,Human Resources,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0705,05-Dec-2026,EMP101,Ajay Reddy,Human Resources,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0706,06-Dec-2026,EMP101,Ajay Reddy,Human Resources,Holiday,,,,,,Unique
+ATT0707,07-Dec-2026,EMP101,Ajay Reddy,Human Resources,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0708,01-Dec-2026,EMP102,Mohan Kumar,IT,Leave,,,,,,Unique
+ATT0709,02-Dec-2026,EMP102,Mohan Kumar,IT,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0710,03-Dec-2026,EMP102,Mohan Kumar,IT,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0711,04-Dec-2026,EMP102,Mohan Kumar,IT,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0712,05-Dec-2026,EMP102,Mohan Kumar,IT,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0713,06-Dec-2026,EMP102,Mohan Kumar,IT,Holiday,,,,,,Unique
+ATT0714,07-Dec-2026,EMP102,Mohan Kumar,IT,Leave,,,,,,Unique
+ATT0715,01-Dec-2026,EMP103,Rahul Iyer,IT,Absent,,,,,,Unique
+ATT0716,02-Dec-2026,EMP103,Rahul Iyer,IT,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0717,03-Dec-2026,EMP103,Rahul Iyer,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0718,04-Dec-2026,EMP103,Rahul Iyer,IT,Absent,,,,,,Unique
+ATT0719,05-Dec-2026,EMP103,Rahul Iyer,IT,Leave,,,,,,Unique
+ATT0720,06-Dec-2026,EMP103,Rahul Iyer,IT,Holiday,,,,,,Unique
+ATT0721,07-Dec-2026,EMP103,Rahul Iyer,IT,Leave,,,,,,Unique
+ATT0722,01-Dec-2026,EMP104,Keerthi Iyer,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0723,02-Dec-2026,EMP104,Keerthi Iyer,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0724,03-Dec-2026,EMP104,Keerthi Iyer,Sales,Absent,,,,,,Unique
+ATT0725,04-Dec-2026,EMP104,Keerthi Iyer,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0726,05-Dec-2026,EMP104,Keerthi Iyer,Sales,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0727,06-Dec-2026,EMP104,Keerthi Iyer,Sales,Holiday,,,,,,Unique
+ATT0728,07-Dec-2026,EMP104,Keerthi Iyer,Sales,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0729,01-Dec-2026,EMP105,Manoj Patel,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0730,02-Dec-2026,EMP105,Manoj Patel,Accounting,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0731,03-Dec-2026,EMP105,Manoj Patel,Accounting,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0732,04-Dec-2026,EMP105,Manoj Patel,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0733,05-Dec-2026,EMP105,Manoj Patel,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0734,06-Dec-2026,EMP105,Manoj Patel,Accounting,Holiday,,,,,,Unique
+ATT0735,07-Dec-2026,EMP105,Manoj Patel,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0736,01-Dec-2026,EMP106,Sneha Gupta,IT,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0737,02-Dec-2026,EMP106,Sneha Gupta,IT,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0738,03-Dec-2026,EMP106,Sneha Gupta,IT,Leave,,,,,,Unique
+ATT0739,04-Dec-2026,EMP106,Sneha Gupta,IT,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0740,05-Dec-2026,EMP106,Sneha Gupta,IT,Absent,,,,,,Unique
+ATT0741,06-Dec-2026,EMP106,Sneha Gupta,IT,Holiday,,,,,,Unique
+ATT0742,07-Dec-2026,EMP106,Sneha Gupta,IT,Absent,,,,,,Unique
+ATT0743,01-Dec-2026,EMP107,Aditya Reddy,Accounting,Absent,,,,,,Unique
+ATT0744,02-Dec-2026,EMP107,Aditya Reddy,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0745,03-Dec-2026,EMP107,Aditya Reddy,Accounting,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0746,04-Dec-2026,EMP107,Aditya Reddy,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0747,05-Dec-2026,EMP107,Aditya Reddy,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0748,06-Dec-2026,EMP107,Aditya Reddy,Accounting,Holiday,,,,,,Unique
+ATT0749,07-Dec-2026,EMP107,Aditya Reddy,Accounting,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0750,01-Dec-2026,EMP108,Manoj Reddy,Accounting,Leave,,,,,,Unique
+ATT0751,02-Dec-2026,EMP108,Manoj Reddy,Accounting,Absent,,,,,,Unique
+ATT0752,03-Dec-2026,EMP108,Manoj Reddy,Accounting,Absent,,,,,,Unique
+ATT0753,04-Dec-2026,EMP108,Manoj Reddy,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0754,05-Dec-2026,EMP108,Manoj Reddy,Accounting,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0755,06-Dec-2026,EMP108,Manoj Reddy,Accounting,Holiday,,,,,,Unique
+ATT0756,07-Dec-2026,EMP108,Manoj Reddy,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0757,01-Dec-2026,EMP109,Priya Pillai,Human Resources,Leave,,,,,,Unique
+ATT0758,02-Dec-2026,EMP109,Priya Pillai,Human Resources,Absent,,,,,,Unique
+ATT0759,03-Dec-2026,EMP109,Priya Pillai,Human Resources,Leave,,,,,,Unique
+ATT0760,04-Dec-2026,EMP109,Priya Pillai,Human Resources,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0761,05-Dec-2026,EMP109,Priya Pillai,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0762,06-Dec-2026,EMP109,Priya Pillai,Human Resources,Holiday,,,,,,Unique
+ATT0763,07-Dec-2026,EMP109,Priya Pillai,Human Resources,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0764,01-Dec-2026,EMP110,Pooja Menon,Sales,Absent,,,,,,Unique
+ATT0765,02-Dec-2026,EMP110,Pooja Menon,Sales,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0766,03-Dec-2026,EMP110,Pooja Menon,Sales,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0767,04-Dec-2026,EMP110,Pooja Menon,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0768,05-Dec-2026,EMP110,Pooja Menon,Sales,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0769,06-Dec-2026,EMP110,Pooja Menon,Sales,Holiday,,,,,,Unique
+ATT0770,07-Dec-2026,EMP110,Pooja Menon,Sales,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0771,01-Dec-2026,EMP111,Asha Patel,Human Resources,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0772,02-Dec-2026,EMP111,Asha Patel,Human Resources,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0773,03-Dec-2026,EMP111,Asha Patel,Human Resources,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0774,04-Dec-2026,EMP111,Asha Patel,Human Resources,Absent,,,,,,Unique
+ATT0775,05-Dec-2026,EMP111,Asha Patel,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0776,06-Dec-2026,EMP111,Asha Patel,Human Resources,Holiday,,,,,,Unique
+ATT0777,07-Dec-2026,EMP111,Asha Patel,Human Resources,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0778,01-Dec-2026,EMP112,Asha Menon,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0779,02-Dec-2026,EMP112,Asha Menon,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0780,03-Dec-2026,EMP112,Asha Menon,Finance,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0781,04-Dec-2026,EMP112,Asha Menon,Finance,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0782,05-Dec-2026,EMP112,Asha Menon,Finance,Leave,,,,,,Unique
+ATT0783,06-Dec-2026,EMP112,Asha Menon,Finance,Holiday,,,,,,Unique
+ATT0784,07-Dec-2026,EMP112,Asha Menon,Finance,Absent,,,,,,Unique
+ATT0785,01-Dec-2026,EMP113,Riya Menon,Sales,Absent,,,,,,Unique
+ATT0786,02-Dec-2026,EMP113,Riya Menon,Sales,Leave,,,,,,Unique
+ATT0787,03-Dec-2026,EMP113,Riya Menon,Sales,Absent,,,,,,Unique
+ATT0788,04-Dec-2026,EMP113,Riya Menon,Sales,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0789,05-Dec-2026,EMP113,Riya Menon,Sales,Leave,,,,,,Unique
+ATT0790,06-Dec-2026,EMP113,Riya Menon,Sales,Holiday,,,,,,Unique
+ATT0791,07-Dec-2026,EMP113,Riya Menon,Sales,Absent,,,,,,Unique
+ATT0792,01-Dec-2026,EMP114,Logesh Menon,Engineering,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0793,02-Dec-2026,EMP114,Logesh Menon,Engineering,Leave,,,,,,Unique
+ATT0794,03-Dec-2026,EMP114,Logesh Menon,Engineering,Leave,,,,,,Unique
+ATT0795,04-Dec-2026,EMP114,Logesh Menon,Engineering,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0796,05-Dec-2026,EMP114,Logesh Menon,Engineering,Absent,,,,,,Unique
+ATT0797,06-Dec-2026,EMP114,Logesh Menon,Engineering,Holiday,,,,,,Unique
+ATT0798,07-Dec-2026,EMP114,Logesh Menon,Engineering,Leave,,,,,,Unique
+ATT0799,01-Dec-2026,EMP115,Kavya Patel,Finance,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0800,02-Dec-2026,EMP115,Kavya Patel,Finance,Leave,,,,,,Unique
+ATT0801,03-Dec-2026,EMP115,Kavya Patel,Finance,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0802,04-Dec-2026,EMP115,Kavya Patel,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0803,05-Dec-2026,EMP115,Kavya Patel,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0804,06-Dec-2026,EMP115,Kavya Patel,Finance,Holiday,,,,,,Unique
+ATT0805,07-Dec-2026,EMP115,Kavya Patel,Finance,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0806,01-Dec-2026,EMP116,Pooja Rao,Finance,Leave,,,,,,Unique
+ATT0807,02-Dec-2026,EMP116,Pooja Rao,Finance,Leave,,,,,,Unique
+ATT0808,03-Dec-2026,EMP116,Pooja Rao,Finance,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0809,04-Dec-2026,EMP116,Pooja Rao,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0810,05-Dec-2026,EMP116,Pooja Rao,Finance,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0811,06-Dec-2026,EMP116,Pooja Rao,Finance,Holiday,,,,,,Unique
+ATT0812,07-Dec-2026,EMP116,Pooja Rao,Finance,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0813,01-Dec-2026,EMP117,Rahul Menon,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0814,02-Dec-2026,EMP117,Rahul Menon,Human Resources,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0815,03-Dec-2026,EMP117,Rahul Menon,Human Resources,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0816,04-Dec-2026,EMP117,Rahul Menon,Human Resources,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0817,05-Dec-2026,EMP117,Rahul Menon,Human Resources,Leave,,,,,,Unique
+ATT0818,06-Dec-2026,EMP117,Rahul Menon,Human Resources,Holiday,,,,,,Unique
+ATT0819,07-Dec-2026,EMP117,Rahul Menon,Human Resources,Leave,,,,,,Unique
+ATT0820,01-Dec-2026,EMP118,Keerthi Verma,Accounting,Leave,,,,,,Unique
+ATT0821,02-Dec-2026,EMP118,Keerthi Verma,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0822,03-Dec-2026,EMP118,Keerthi Verma,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0823,04-Dec-2026,EMP118,Keerthi Verma,Accounting,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0824,05-Dec-2026,EMP118,Keerthi Verma,Accounting,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0825,06-Dec-2026,EMP118,Keerthi Verma,Accounting,Holiday,,,,,,Unique
+ATT0826,07-Dec-2026,EMP118,Keerthi Verma,Accounting,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0827,01-Dec-2026,EMP119,Asha Patel,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0828,02-Dec-2026,EMP119,Asha Patel,Engineering,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0829,03-Dec-2026,EMP119,Asha Patel,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0830,04-Dec-2026,EMP119,Asha Patel,Engineering,Leave,,,,,,Unique
+ATT0831,05-Dec-2026,EMP119,Asha Patel,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0832,06-Dec-2026,EMP119,Asha Patel,Engineering,Holiday,,,,,,Unique
+ATT0833,07-Dec-2026,EMP119,Asha Patel,Engineering,Absent,,,,,,Unique
+ATT0834,01-Dec-2026,EMP120,Lavanya Gupta,Marketing,Leave,,,,,,Unique
+ATT0835,02-Dec-2026,EMP120,Lavanya Gupta,Marketing,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0836,03-Dec-2026,EMP120,Lavanya Gupta,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0837,04-Dec-2026,EMP120,Lavanya Gupta,Marketing,Absent,,,,,,Unique
+ATT0838,05-Dec-2026,EMP120,Lavanya Gupta,Marketing,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0839,06-Dec-2026,EMP120,Lavanya Gupta,Marketing,Holiday,,,,,,Unique
+ATT0840,07-Dec-2026,EMP120,Lavanya Gupta,Marketing,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0841,01-Dec-2026,EMP121,Deepa Menon,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0842,02-Dec-2026,EMP121,Deepa Menon,Engineering,Leave,,,,,,Unique
+ATT0843,03-Dec-2026,EMP121,Deepa Menon,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0844,04-Dec-2026,EMP121,Deepa Menon,Engineering,Absent,,,,,,Unique
+ATT0845,05-Dec-2026,EMP121,Deepa Menon,Engineering,Leave,,,,,,Unique
+ATT0846,06-Dec-2026,EMP121,Deepa Menon,Engineering,Holiday,,,,,,Unique
+ATT0847,07-Dec-2026,EMP121,Deepa Menon,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0848,01-Dec-2026,EMP122,Ajay Verma,Accounting,Leave,,,,,,Unique
+ATT0849,02-Dec-2026,EMP122,Ajay Verma,Accounting,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0850,03-Dec-2026,EMP122,Ajay Verma,Accounting,Leave,,,,,,Unique
+ATT0851,04-Dec-2026,EMP122,Ajay Verma,Accounting,Absent,,,,,,Unique
+ATT0852,05-Dec-2026,EMP122,Ajay Verma,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0853,06-Dec-2026,EMP122,Ajay Verma,Accounting,Holiday,,,,,,Unique
+ATT0854,07-Dec-2026,EMP122,Ajay Verma,Accounting,Absent,,,,,,Unique
+ATT0855,01-Dec-2026,EMP123,Sneha Verma,Marketing,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0856,02-Dec-2026,EMP123,Sneha Verma,Marketing,Leave,,,,,,Unique
+ATT0857,03-Dec-2026,EMP123,Sneha Verma,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0858,04-Dec-2026,EMP123,Sneha Verma,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0859,05-Dec-2026,EMP123,Sneha Verma,Marketing,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT0860,06-Dec-2026,EMP123,Sneha Verma,Marketing,Holiday,,,,,,Unique
+ATT0861,07-Dec-2026,EMP123,Sneha Verma,Marketing,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0862,01-Dec-2026,EMP124,Varun Pillai,Engineering,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0863,02-Dec-2026,EMP124,Varun Pillai,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0864,03-Dec-2026,EMP124,Varun Pillai,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT0865,04-Dec-2026,EMP124,Varun Pillai,Engineering,Leave,,,,,,Unique
+ATT0866,05-Dec-2026,EMP124,Varun Pillai,Engineering,Leave,,,,,,Unique
+ATT0867,06-Dec-2026,EMP124,Varun Pillai,Engineering,Holiday,,,,,,Unique
+ATT0868,07-Dec-2026,EMP124,Varun Pillai,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0869,01-Dec-2026,EMP125,Rahul Iyer,Engineering,Absent,,,,,,Unique
+ATT0870,02-Dec-2026,EMP125,Rahul Iyer,Engineering,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0871,03-Dec-2026,EMP125,Rahul Iyer,Engineering,Leave,,,,,,Unique
+ATT0872,04-Dec-2026,EMP125,Rahul Iyer,Engineering,Leave,,,,,,Unique
+ATT0873,05-Dec-2026,EMP125,Rahul Iyer,Engineering,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0874,06-Dec-2026,EMP125,Rahul Iyer,Engineering,Holiday,,,,,,Unique
+ATT0875,07-Dec-2026,EMP125,Rahul Iyer,Engineering,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0876,01-Dec-2026,EMP126,Sanjay Verma,IT,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0877,02-Dec-2026,EMP126,Sanjay Verma,IT,Absent,,,,,,Unique
+ATT0878,03-Dec-2026,EMP126,Sanjay Verma,IT,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0879,04-Dec-2026,EMP126,Sanjay Verma,IT,Leave,,,,,,Unique
+ATT0880,05-Dec-2026,EMP126,Sanjay Verma,IT,Absent,,,,,,Unique
+ATT0881,06-Dec-2026,EMP126,Sanjay Verma,IT,Holiday,,,,,,Unique
+ATT0882,07-Dec-2026,EMP126,Sanjay Verma,IT,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0883,01-Dec-2026,EMP127,Rahul Pillai,Marketing,Absent,,,,,,Unique
+ATT0884,02-Dec-2026,EMP127,Rahul Pillai,Marketing,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0885,03-Dec-2026,EMP127,Rahul Pillai,Marketing,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT0886,04-Dec-2026,EMP127,Rahul Pillai,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0887,05-Dec-2026,EMP127,Rahul Pillai,Marketing,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0888,06-Dec-2026,EMP127,Rahul Pillai,Marketing,Holiday,,,,,,Unique
+ATT0889,07-Dec-2026,EMP127,Rahul Pillai,Marketing,Leave,,,,,,Unique
+ATT0890,01-Dec-2026,EMP128,Pranav Reddy,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0891,02-Dec-2026,EMP128,Pranav Reddy,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0892,03-Dec-2026,EMP128,Pranav Reddy,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0893,04-Dec-2026,EMP128,Pranav Reddy,Accounting,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0894,05-Dec-2026,EMP128,Pranav Reddy,Accounting,Leave,,,,,,Unique
+ATT0895,06-Dec-2026,EMP128,Pranav Reddy,Accounting,Holiday,,,,,,Unique
+ATT0896,07-Dec-2026,EMP128,Pranav Reddy,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0897,01-Dec-2026,EMP129,Kavya Kumar,IT,Leave,,,,,,Unique
+ATT0898,02-Dec-2026,EMP129,Kavya Kumar,IT,Absent,,,,,,Unique
+ATT0899,03-Dec-2026,EMP129,Kavya Kumar,IT,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0900,04-Dec-2026,EMP129,Kavya Kumar,IT,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0901,05-Dec-2026,EMP129,Kavya Kumar,IT,Absent,,,,,,Unique
+ATT0902,06-Dec-2026,EMP129,Kavya Kumar,IT,Holiday,,,,,,Unique
+ATT0903,07-Dec-2026,EMP129,Kavya Kumar,IT,Absent,,,,,,Unique
+ATT0904,01-Dec-2026,EMP130,Vikram Patel,Sales,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0905,02-Dec-2026,EMP130,Vikram Patel,Sales,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0906,03-Dec-2026,EMP130,Vikram Patel,Sales,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0907,04-Dec-2026,EMP130,Vikram Patel,Sales,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT0908,05-Dec-2026,EMP130,Vikram Patel,Sales,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0909,06-Dec-2026,EMP130,Vikram Patel,Sales,Holiday,,,,,,Unique
+ATT0910,07-Dec-2026,EMP130,Vikram Patel,Sales,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0911,01-Dec-2026,EMP131,Lavanya Kumar,Accounting,Leave,,,,,,Unique
+ATT0912,02-Dec-2026,EMP131,Lavanya Kumar,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0913,03-Dec-2026,EMP131,Lavanya Kumar,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0914,04-Dec-2026,EMP131,Lavanya Kumar,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0915,05-Dec-2026,EMP131,Lavanya Kumar,Accounting,Leave,,,,,,Unique
+ATT0916,06-Dec-2026,EMP131,Lavanya Kumar,Accounting,Holiday,,,,,,Unique
+ATT0917,07-Dec-2026,EMP131,Lavanya Kumar,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0918,01-Dec-2026,EMP132,Arun Menon,Marketing,Absent,,,,,,Unique
+ATT0919,02-Dec-2026,EMP132,Arun Menon,Marketing,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0920,03-Dec-2026,EMP132,Arun Menon,Marketing,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0921,04-Dec-2026,EMP132,Arun Menon,Marketing,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0922,05-Dec-2026,EMP132,Arun Menon,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0923,06-Dec-2026,EMP132,Arun Menon,Marketing,Holiday,,,,,,Unique
+ATT0924,07-Dec-2026,EMP132,Arun Menon,Marketing,Leave,,,,,,Unique
+ATT0925,01-Dec-2026,EMP133,Divya Kumar,Sales,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT0926,02-Dec-2026,EMP133,Divya Kumar,Sales,Absent,,,,,,Unique
+ATT0927,03-Dec-2026,EMP133,Divya Kumar,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0928,04-Dec-2026,EMP133,Divya Kumar,Sales,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0929,05-Dec-2026,EMP133,Divya Kumar,Sales,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0930,06-Dec-2026,EMP133,Divya Kumar,Sales,Holiday,,,,,,Unique
+ATT0931,07-Dec-2026,EMP133,Divya Kumar,Sales,Leave,,,,,,Unique
+ATT0932,01-Dec-2026,EMP134,Mohan Kumar,Human Resources,Absent,,,,,,Unique
+ATT0933,02-Dec-2026,EMP134,Mohan Kumar,Human Resources,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0934,03-Dec-2026,EMP134,Mohan Kumar,Human Resources,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT0935,04-Dec-2026,EMP134,Mohan Kumar,Human Resources,Absent,,,,,,Unique
+ATT0936,05-Dec-2026,EMP134,Mohan Kumar,Human Resources,Absent,,,,,,Unique
+ATT0937,06-Dec-2026,EMP134,Mohan Kumar,Human Resources,Holiday,,,,,,Unique
+ATT0938,07-Dec-2026,EMP134,Mohan Kumar,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0939,01-Dec-2026,EMP135,Sneha Verma,IT,Leave,,,,,,Unique
+ATT0940,02-Dec-2026,EMP135,Sneha Verma,IT,Absent,,,,,,Unique
+ATT0941,03-Dec-2026,EMP135,Sneha Verma,IT,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0942,04-Dec-2026,EMP135,Sneha Verma,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0943,05-Dec-2026,EMP135,Sneha Verma,IT,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0944,06-Dec-2026,EMP135,Sneha Verma,IT,Holiday,,,,,,Unique
+ATT0945,07-Dec-2026,EMP135,Sneha Verma,IT,Absent,,,,,,Unique
+ATT0946,01-Dec-2026,EMP136,Ajay Nair,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0947,02-Dec-2026,EMP136,Ajay Nair,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0948,03-Dec-2026,EMP136,Ajay Nair,Engineering,Leave,,,,,,Unique
+ATT0949,04-Dec-2026,EMP136,Ajay Nair,Engineering,Absent,,,,,,Unique
+ATT0950,05-Dec-2026,EMP136,Ajay Nair,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0951,06-Dec-2026,EMP136,Ajay Nair,Engineering,Holiday,,,,,,Unique
+ATT0952,07-Dec-2026,EMP136,Ajay Nair,Engineering,Leave,,,,,,Unique
+ATT0953,01-Dec-2026,EMP137,Rohan Menon,Human Resources,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0954,02-Dec-2026,EMP137,Rohan Menon,Human Resources,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT0955,03-Dec-2026,EMP137,Rohan Menon,Human Resources,Absent,,,,,,Unique
+ATT0956,04-Dec-2026,EMP137,Rohan Menon,Human Resources,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0957,05-Dec-2026,EMP137,Rohan Menon,Human Resources,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0958,06-Dec-2026,EMP137,Rohan Menon,Human Resources,Holiday,,,,,,Unique
+ATT0959,07-Dec-2026,EMP137,Rohan Menon,Human Resources,Leave,,,,,,Unique
+ATT0960,01-Dec-2026,EMP138,Meena Rao,Sales,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0961,02-Dec-2026,EMP138,Meena Rao,Sales,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0962,03-Dec-2026,EMP138,Meena Rao,Sales,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0963,04-Dec-2026,EMP138,Meena Rao,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0964,05-Dec-2026,EMP138,Meena Rao,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0965,06-Dec-2026,EMP138,Meena Rao,Sales,Holiday,,,,,,Unique
+ATT0966,07-Dec-2026,EMP138,Meena Rao,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT0967,01-Dec-2026,EMP139,Ishita Pillai,Marketing,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT0968,02-Dec-2026,EMP139,Ishita Pillai,Marketing,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0969,03-Dec-2026,EMP139,Ishita Pillai,Marketing,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT0970,04-Dec-2026,EMP139,Ishita Pillai,Marketing,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0971,05-Dec-2026,EMP139,Ishita Pillai,Marketing,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0972,06-Dec-2026,EMP139,Ishita Pillai,Marketing,Holiday,,,,,,Unique
+ATT0973,07-Dec-2026,EMP139,Ishita Pillai,Marketing,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT0974,01-Dec-2026,EMP140,Ishita Kumar,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0975,02-Dec-2026,EMP140,Ishita Kumar,IT,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0976,03-Dec-2026,EMP140,Ishita Kumar,IT,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT0977,04-Dec-2026,EMP140,Ishita Kumar,IT,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT0978,05-Dec-2026,EMP140,Ishita Kumar,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0979,06-Dec-2026,EMP140,Ishita Kumar,IT,Holiday,,,,,,Unique
+ATT0980,07-Dec-2026,EMP140,Ishita Kumar,IT,Absent,,,,,,Unique
+ATT0981,01-Dec-2026,EMP141,Mohan Nair,Engineering,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT0982,02-Dec-2026,EMP141,Mohan Nair,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT0983,03-Dec-2026,EMP141,Mohan Nair,Engineering,Leave,,,,,,Unique
+ATT0984,04-Dec-2026,EMP141,Mohan Nair,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT0985,05-Dec-2026,EMP141,Mohan Nair,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT0986,06-Dec-2026,EMP141,Mohan Nair,Engineering,Holiday,,,,,,Unique
+ATT0987,07-Dec-2026,EMP141,Mohan Nair,Engineering,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT0988,01-Dec-2026,EMP142,Logesh Nair,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT0989,02-Dec-2026,EMP142,Logesh Nair,Engineering,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT0990,03-Dec-2026,EMP142,Logesh Nair,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0991,04-Dec-2026,EMP142,Logesh Nair,Engineering,Leave,,,,,,Unique
+ATT0992,05-Dec-2026,EMP142,Logesh Nair,Engineering,Absent,,,,,,Unique
+ATT0993,06-Dec-2026,EMP142,Logesh Nair,Engineering,Holiday,,,,,,Unique
+ATT0994,07-Dec-2026,EMP142,Logesh Nair,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT0995,01-Dec-2026,EMP143,Rahul Verma,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT0996,02-Dec-2026,EMP143,Rahul Verma,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT0997,03-Dec-2026,EMP143,Rahul Verma,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT0998,04-Dec-2026,EMP143,Rahul Verma,Finance,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT0999,05-Dec-2026,EMP143,Rahul Verma,Finance,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1000,06-Dec-2026,EMP143,Rahul Verma,Finance,Holiday,,,,,,Unique
+ATT1001,07-Dec-2026,EMP143,Rahul Verma,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1002,01-Dec-2026,EMP144,Asha Reddy,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1003,02-Dec-2026,EMP144,Asha Reddy,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1004,03-Dec-2026,EMP144,Asha Reddy,Engineering,Absent,,,,,,Unique
+ATT1005,04-Dec-2026,EMP144,Asha Reddy,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1006,05-Dec-2026,EMP144,Asha Reddy,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1007,06-Dec-2026,EMP144,Asha Reddy,Engineering,Holiday,,,,,,Unique
+ATT1008,07-Dec-2026,EMP144,Asha Reddy,Engineering,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1009,01-Dec-2026,EMP145,Deepa Rao,Marketing,Leave,,,,,,Unique
+ATT1010,02-Dec-2026,EMP145,Deepa Rao,Marketing,Absent,,,,,,Unique
+ATT1011,03-Dec-2026,EMP145,Deepa Rao,Marketing,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1012,04-Dec-2026,EMP145,Deepa Rao,Marketing,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1013,05-Dec-2026,EMP145,Deepa Rao,Marketing,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1014,06-Dec-2026,EMP145,Deepa Rao,Marketing,Holiday,,,,,,Unique
+ATT1015,07-Dec-2026,EMP145,Deepa Rao,Marketing,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1016,01-Dec-2026,EMP146,Rahul Rao,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1017,02-Dec-2026,EMP146,Rahul Rao,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1018,03-Dec-2026,EMP146,Rahul Rao,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1019,04-Dec-2026,EMP146,Rahul Rao,Engineering,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1020,05-Dec-2026,EMP146,Rahul Rao,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1021,06-Dec-2026,EMP146,Rahul Rao,Engineering,Holiday,,,,,,Unique
+ATT1022,07-Dec-2026,EMP146,Rahul Rao,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1023,01-Dec-2026,EMP147,Sanjay Menon,Finance,Absent,,,,,,Unique
+ATT1024,02-Dec-2026,EMP147,Sanjay Menon,Finance,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1025,03-Dec-2026,EMP147,Sanjay Menon,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1026,04-Dec-2026,EMP147,Sanjay Menon,Finance,Absent,,,,,,Unique
+ATT1027,05-Dec-2026,EMP147,Sanjay Menon,Finance,Absent,,,,,,Unique
+ATT1028,06-Dec-2026,EMP147,Sanjay Menon,Finance,Holiday,,,,,,Unique
+ATT1029,07-Dec-2026,EMP147,Sanjay Menon,Finance,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1030,01-Dec-2026,EMP148,Swathi Sharma,IT,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1031,02-Dec-2026,EMP148,Swathi Sharma,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1032,03-Dec-2026,EMP148,Swathi Sharma,IT,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1033,04-Dec-2026,EMP148,Swathi Sharma,IT,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1034,05-Dec-2026,EMP148,Swathi Sharma,IT,Absent,,,,,,Unique
+ATT1035,06-Dec-2026,EMP148,Swathi Sharma,IT,Holiday,,,,,,Unique
+ATT1036,07-Dec-2026,EMP148,Swathi Sharma,IT,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1037,01-Dec-2026,EMP149,Vikram Verma,Sales,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT1038,02-Dec-2026,EMP149,Vikram Verma,Sales,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1039,03-Dec-2026,EMP149,Vikram Verma,Sales,Absent,,,,,,Unique
+ATT1040,04-Dec-2026,EMP149,Vikram Verma,Sales,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1041,05-Dec-2026,EMP149,Vikram Verma,Sales,Absent,,,,,,Unique
+ATT1042,06-Dec-2026,EMP149,Vikram Verma,Sales,Holiday,,,,,,Unique
+ATT1043,07-Dec-2026,EMP149,Vikram Verma,Sales,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1044,01-Dec-2026,EMP150,Meena Nair,Marketing,Absent,,,,,,Unique
+ATT1045,02-Dec-2026,EMP150,Meena Nair,Marketing,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1046,03-Dec-2026,EMP150,Meena Nair,Marketing,Absent,,,,,,Unique
+ATT1047,04-Dec-2026,EMP150,Meena Nair,Marketing,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1048,05-Dec-2026,EMP150,Meena Nair,Marketing,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1049,06-Dec-2026,EMP150,Meena Nair,Marketing,Holiday,,,,,,Unique
+ATT1050,07-Dec-2026,EMP150,Meena Nair,Marketing,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1051,01-Dec-2026,EMP151,Priya Verma,Sales,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1052,02-Dec-2026,EMP151,Priya Verma,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT1053,03-Dec-2026,EMP151,Priya Verma,Sales,Leave,,,,,,Unique
+ATT1054,04-Dec-2026,EMP151,Priya Verma,Sales,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1055,05-Dec-2026,EMP151,Priya Verma,Sales,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1056,06-Dec-2026,EMP151,Priya Verma,Sales,Holiday,,,,,,Unique
+ATT1057,07-Dec-2026,EMP151,Priya Verma,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1058,01-Dec-2026,EMP152,Ananya Gupta,Human Resources,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1059,02-Dec-2026,EMP152,Ananya Gupta,Human Resources,Absent,,,,,,Unique
+ATT1060,03-Dec-2026,EMP152,Ananya Gupta,Human Resources,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1061,04-Dec-2026,EMP152,Ananya Gupta,Human Resources,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1062,05-Dec-2026,EMP152,Ananya Gupta,Human Resources,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1063,06-Dec-2026,EMP152,Ananya Gupta,Human Resources,Holiday,,,,,,Unique
+ATT1064,07-Dec-2026,EMP152,Ananya Gupta,Human Resources,Leave,,,,,,Unique
+ATT1065,01-Dec-2026,EMP153,Aditya Sharma,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1066,02-Dec-2026,EMP153,Aditya Sharma,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1067,03-Dec-2026,EMP153,Aditya Sharma,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1068,04-Dec-2026,EMP153,Aditya Sharma,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1069,05-Dec-2026,EMP153,Aditya Sharma,Finance,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1070,06-Dec-2026,EMP153,Aditya Sharma,Finance,Holiday,,,,,,Unique
+ATT1071,07-Dec-2026,EMP153,Aditya Sharma,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1072,01-Dec-2026,EMP154,Suresh Gupta,Engineering,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1073,02-Dec-2026,EMP154,Suresh Gupta,Engineering,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1074,03-Dec-2026,EMP154,Suresh Gupta,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1075,04-Dec-2026,EMP154,Suresh Gupta,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1076,05-Dec-2026,EMP154,Suresh Gupta,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1077,06-Dec-2026,EMP154,Suresh Gupta,Engineering,Holiday,,,,,,Unique
+ATT1078,07-Dec-2026,EMP154,Suresh Gupta,Engineering,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1079,01-Dec-2026,EMP155,Priya Reddy,Marketing,Absent,,,,,,Unique
+ATT1080,02-Dec-2026,EMP155,Priya Reddy,Marketing,Absent,,,,,,Unique
+ATT1081,03-Dec-2026,EMP155,Priya Reddy,Marketing,Leave,,,,,,Unique
+ATT1082,04-Dec-2026,EMP155,Priya Reddy,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1083,05-Dec-2026,EMP155,Priya Reddy,Marketing,Leave,,,,,,Unique
+ATT1084,06-Dec-2026,EMP155,Priya Reddy,Marketing,Holiday,,,,,,Unique
+ATT1085,07-Dec-2026,EMP155,Priya Reddy,Marketing,Absent,,,,,,Unique
+ATT1086,01-Dec-2026,EMP156,Lavanya Rao,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1087,02-Dec-2026,EMP156,Lavanya Rao,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1088,03-Dec-2026,EMP156,Lavanya Rao,Engineering,Absent,,,,,,Unique
+ATT1089,04-Dec-2026,EMP156,Lavanya Rao,Engineering,Absent,,,,,,Unique
+ATT1090,05-Dec-2026,EMP156,Lavanya Rao,Engineering,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1091,06-Dec-2026,EMP156,Lavanya Rao,Engineering,Holiday,,,,,,Unique
+ATT1092,07-Dec-2026,EMP156,Lavanya Rao,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1093,01-Dec-2026,EMP157,Nisha Gupta,Sales,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1094,02-Dec-2026,EMP157,Nisha Gupta,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1095,03-Dec-2026,EMP157,Nisha Gupta,Sales,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1096,04-Dec-2026,EMP157,Nisha Gupta,Sales,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1097,05-Dec-2026,EMP157,Nisha Gupta,Sales,Absent,,,,,,Unique
+ATT1098,06-Dec-2026,EMP157,Nisha Gupta,Sales,Holiday,,,,,,Unique
+ATT1099,07-Dec-2026,EMP157,Nisha Gupta,Sales,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1100,01-Dec-2026,EMP158,Rahul Sharma,Accounting,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1101,02-Dec-2026,EMP158,Rahul Sharma,Accounting,Leave,,,,,,Unique
+ATT1102,03-Dec-2026,EMP158,Rahul Sharma,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1103,04-Dec-2026,EMP158,Rahul Sharma,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1104,05-Dec-2026,EMP158,Rahul Sharma,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1105,06-Dec-2026,EMP158,Rahul Sharma,Accounting,Holiday,,,,,,Unique
+ATT1106,07-Dec-2026,EMP158,Rahul Sharma,Accounting,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1107,01-Dec-2026,EMP159,Pooja Iyer,Human Resources,Leave,,,,,,Unique
+ATT1108,02-Dec-2026,EMP159,Pooja Iyer,Human Resources,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1109,03-Dec-2026,EMP159,Pooja Iyer,Human Resources,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1110,04-Dec-2026,EMP159,Pooja Iyer,Human Resources,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1111,05-Dec-2026,EMP159,Pooja Iyer,Human Resources,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1112,06-Dec-2026,EMP159,Pooja Iyer,Human Resources,Holiday,,,,,,Unique
+ATT1113,07-Dec-2026,EMP159,Pooja Iyer,Human Resources,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1114,01-Dec-2026,EMP160,Ananya Patel,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1115,02-Dec-2026,EMP160,Ananya Patel,Finance,Absent,,,,,,Unique
+ATT1116,03-Dec-2026,EMP160,Ananya Patel,Finance,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1117,04-Dec-2026,EMP160,Ananya Patel,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1118,05-Dec-2026,EMP160,Ananya Patel,Finance,Absent,,,,,,Unique
+ATT1119,06-Dec-2026,EMP160,Ananya Patel,Finance,Holiday,,,,,,Unique
+ATT1120,07-Dec-2026,EMP160,Ananya Patel,Finance,Absent,,,,,,Unique
+ATT1121,01-Dec-2026,EMP161,Karthik Kumar,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1122,02-Dec-2026,EMP161,Karthik Kumar,Finance,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1123,03-Dec-2026,EMP161,Karthik Kumar,Finance,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1124,04-Dec-2026,EMP161,Karthik Kumar,Finance,Leave,,,,,,Unique
+ATT1125,05-Dec-2026,EMP161,Karthik Kumar,Finance,Leave,,,,,,Unique
+ATT1126,06-Dec-2026,EMP161,Karthik Kumar,Finance,Holiday,,,,,,Unique
+ATT1127,07-Dec-2026,EMP161,Karthik Kumar,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1128,01-Dec-2026,EMP162,Sneha Menon,Accounting,Leave,,,,,,Unique
+ATT1129,02-Dec-2026,EMP162,Sneha Menon,Accounting,Absent,,,,,,Unique
+ATT1130,03-Dec-2026,EMP162,Sneha Menon,Accounting,Leave,,,,,,Unique
+ATT1131,04-Dec-2026,EMP162,Sneha Menon,Accounting,Leave,,,,,,Unique
+ATT1132,05-Dec-2026,EMP162,Sneha Menon,Accounting,Absent,,,,,,Unique
+ATT1133,06-Dec-2026,EMP162,Sneha Menon,Accounting,Holiday,,,,,,Unique
+ATT1134,07-Dec-2026,EMP162,Sneha Menon,Accounting,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1135,01-Dec-2026,EMP163,Nikhil Menon,Human Resources,Absent,,,,,,Unique
+ATT1136,02-Dec-2026,EMP163,Nikhil Menon,Human Resources,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1137,03-Dec-2026,EMP163,Nikhil Menon,Human Resources,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT1138,04-Dec-2026,EMP163,Nikhil Menon,Human Resources,Absent,,,,,,Unique
+ATT1139,05-Dec-2026,EMP163,Nikhil Menon,Human Resources,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1140,06-Dec-2026,EMP163,Nikhil Menon,Human Resources,Holiday,,,,,,Unique
+ATT1141,07-Dec-2026,EMP163,Nikhil Menon,Human Resources,Absent,,,,,,Unique
+ATT1142,01-Dec-2026,EMP164,Aditya Sharma,Human Resources,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1143,02-Dec-2026,EMP164,Aditya Sharma,Human Resources,Leave,,,,,,Unique
+ATT1144,03-Dec-2026,EMP164,Aditya Sharma,Human Resources,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1145,04-Dec-2026,EMP164,Aditya Sharma,Human Resources,Absent,,,,,,Unique
+ATT1146,05-Dec-2026,EMP164,Aditya Sharma,Human Resources,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1147,06-Dec-2026,EMP164,Aditya Sharma,Human Resources,Holiday,,,,,,Unique
+ATT1148,07-Dec-2026,EMP164,Aditya Sharma,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1149,01-Dec-2026,EMP165,Logesh Menon,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1150,02-Dec-2026,EMP165,Logesh Menon,Engineering,Leave,,,,,,Unique
+ATT1151,03-Dec-2026,EMP165,Logesh Menon,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1152,04-Dec-2026,EMP165,Logesh Menon,Engineering,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1153,05-Dec-2026,EMP165,Logesh Menon,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1154,06-Dec-2026,EMP165,Logesh Menon,Engineering,Holiday,,,,,,Unique
+ATT1155,07-Dec-2026,EMP165,Logesh Menon,Engineering,Leave,,,,,,Unique
+ATT1156,01-Dec-2026,EMP166,Priya Verma,IT,Leave,,,,,,Unique
+ATT1157,02-Dec-2026,EMP166,Priya Verma,IT,Leave,,,,,,Unique
+ATT1158,03-Dec-2026,EMP166,Priya Verma,IT,Absent,,,,,,Unique
+ATT1159,04-Dec-2026,EMP166,Priya Verma,IT,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1160,05-Dec-2026,EMP166,Priya Verma,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1161,06-Dec-2026,EMP166,Priya Verma,IT,Holiday,,,,,,Unique
+ATT1162,07-Dec-2026,EMP166,Priya Verma,IT,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1163,01-Dec-2026,EMP167,Aditya Gupta,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1164,02-Dec-2026,EMP167,Aditya Gupta,Marketing,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1165,03-Dec-2026,EMP167,Aditya Gupta,Marketing,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1166,04-Dec-2026,EMP167,Aditya Gupta,Marketing,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1167,05-Dec-2026,EMP167,Aditya Gupta,Marketing,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1168,06-Dec-2026,EMP167,Aditya Gupta,Marketing,Holiday,,,,,,Unique
+ATT1169,07-Dec-2026,EMP167,Aditya Gupta,Marketing,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1170,01-Dec-2026,EMP168,Meena Iyer,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1171,02-Dec-2026,EMP168,Meena Iyer,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1172,03-Dec-2026,EMP168,Meena Iyer,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1173,04-Dec-2026,EMP168,Meena Iyer,Accounting,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1174,05-Dec-2026,EMP168,Meena Iyer,Accounting,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1175,06-Dec-2026,EMP168,Meena Iyer,Accounting,Holiday,,,,,,Unique
+ATT1176,07-Dec-2026,EMP168,Meena Iyer,Accounting,Leave,,,,,,Unique
+ATT1177,01-Dec-2026,EMP169,Rahul Nair,Engineering,Leave,,,,,,Unique
+ATT1178,02-Dec-2026,EMP169,Rahul Nair,Engineering,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1179,03-Dec-2026,EMP169,Rahul Nair,Engineering,Absent,,,,,,Unique
+ATT1180,04-Dec-2026,EMP169,Rahul Nair,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1181,05-Dec-2026,EMP169,Rahul Nair,Engineering,Absent,,,,,,Unique
+ATT1182,06-Dec-2026,EMP169,Rahul Nair,Engineering,Holiday,,,,,,Unique
+ATT1183,07-Dec-2026,EMP169,Rahul Nair,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1184,01-Dec-2026,EMP170,Logesh Nair,Engineering,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1185,02-Dec-2026,EMP170,Logesh Nair,Engineering,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1186,03-Dec-2026,EMP170,Logesh Nair,Engineering,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1187,04-Dec-2026,EMP170,Logesh Nair,Engineering,Absent,,,,,,Unique
+ATT1188,05-Dec-2026,EMP170,Logesh Nair,Engineering,Leave,,,,,,Unique
+ATT1189,06-Dec-2026,EMP170,Logesh Nair,Engineering,Holiday,,,,,,Unique
+ATT1190,07-Dec-2026,EMP170,Logesh Nair,Engineering,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1191,01-Dec-2026,EMP171,Kavya Kumar,Sales,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1192,02-Dec-2026,EMP171,Kavya Kumar,Sales,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT1193,03-Dec-2026,EMP171,Kavya Kumar,Sales,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1194,04-Dec-2026,EMP171,Kavya Kumar,Sales,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1195,05-Dec-2026,EMP171,Kavya Kumar,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1196,06-Dec-2026,EMP171,Kavya Kumar,Sales,Holiday,,,,,,Unique
+ATT1197,07-Dec-2026,EMP171,Kavya Kumar,Sales,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1198,01-Dec-2026,EMP172,Arun Verma,Human Resources,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1199,02-Dec-2026,EMP172,Arun Verma,Human Resources,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT1200,03-Dec-2026,EMP172,Arun Verma,Human Resources,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1201,04-Dec-2026,EMP172,Arun Verma,Human Resources,Absent,,,,,,Unique
+ATT1202,05-Dec-2026,EMP172,Arun Verma,Human Resources,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1203,06-Dec-2026,EMP172,Arun Verma,Human Resources,Holiday,,,,,,Unique
+ATT1204,07-Dec-2026,EMP172,Arun Verma,Human Resources,Absent,,,,,,Unique
+ATT1205,01-Dec-2026,EMP173,Vikram Gupta,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1206,02-Dec-2026,EMP173,Vikram Gupta,Engineering,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT1207,03-Dec-2026,EMP173,Vikram Gupta,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1208,04-Dec-2026,EMP173,Vikram Gupta,Engineering,Leave,,,,,,Unique
+ATT1209,05-Dec-2026,EMP173,Vikram Gupta,Engineering,Absent,,,,,,Unique
+ATT1210,06-Dec-2026,EMP173,Vikram Gupta,Engineering,Holiday,,,,,,Unique
+ATT1211,07-Dec-2026,EMP173,Vikram Gupta,Engineering,Absent,,,,,,Unique
+ATT1212,01-Dec-2026,EMP174,Kavya Reddy,Engineering,Leave,,,,,,Unique
+ATT1213,02-Dec-2026,EMP174,Kavya Reddy,Engineering,Absent,,,,,,Unique
+ATT1214,03-Dec-2026,EMP174,Kavya Reddy,Engineering,Leave,,,,,,Unique
+ATT1215,04-Dec-2026,EMP174,Kavya Reddy,Engineering,Leave,,,,,,Unique
+ATT1216,05-Dec-2026,EMP174,Kavya Reddy,Engineering,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1217,06-Dec-2026,EMP174,Kavya Reddy,Engineering,Holiday,,,,,,Unique
+ATT1218,07-Dec-2026,EMP174,Kavya Reddy,Engineering,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1219,01-Dec-2026,EMP175,Karthik Menon,Engineering,Leave,,,,,,Unique
+ATT1220,02-Dec-2026,EMP175,Karthik Menon,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1221,03-Dec-2026,EMP175,Karthik Menon,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1222,04-Dec-2026,EMP175,Karthik Menon,Engineering,Absent,,,,,,Unique
+ATT1223,05-Dec-2026,EMP175,Karthik Menon,Engineering,Absent,,,,,,Unique
+ATT1224,06-Dec-2026,EMP175,Karthik Menon,Engineering,Holiday,,,,,,Unique
+ATT1225,07-Dec-2026,EMP175,Karthik Menon,Engineering,Leave,,,,,,Unique
+ATT1226,01-Dec-2026,EMP176,Mohan Rao,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1227,02-Dec-2026,EMP176,Mohan Rao,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1228,03-Dec-2026,EMP176,Mohan Rao,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1229,04-Dec-2026,EMP176,Mohan Rao,Accounting,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1230,05-Dec-2026,EMP176,Mohan Rao,Accounting,Leave,,,,,,Unique
+ATT1231,06-Dec-2026,EMP176,Mohan Rao,Accounting,Holiday,,,,,,Unique
+ATT1232,07-Dec-2026,EMP176,Mohan Rao,Accounting,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1233,01-Dec-2026,EMP177,Varun Gupta,Marketing,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT1234,02-Dec-2026,EMP177,Varun Gupta,Marketing,Leave,,,,,,Unique
+ATT1235,03-Dec-2026,EMP177,Varun Gupta,Marketing,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1236,04-Dec-2026,EMP177,Varun Gupta,Marketing,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1237,05-Dec-2026,EMP177,Varun Gupta,Marketing,Absent,,,,,,Unique
+ATT1238,06-Dec-2026,EMP177,Varun Gupta,Marketing,Holiday,,,,,,Unique
+ATT1239,07-Dec-2026,EMP177,Varun Gupta,Marketing,Leave,,,,,,Unique
+ATT1240,01-Dec-2026,EMP178,Asha Rao,Sales,Leave,,,,,,Unique
+ATT1241,02-Dec-2026,EMP178,Asha Rao,Sales,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1242,03-Dec-2026,EMP178,Asha Rao,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1243,04-Dec-2026,EMP178,Asha Rao,Sales,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1244,05-Dec-2026,EMP178,Asha Rao,Sales,Absent,,,,,,Unique
+ATT1245,06-Dec-2026,EMP178,Asha Rao,Sales,Holiday,,,,,,Unique
+ATT1246,07-Dec-2026,EMP178,Asha Rao,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1247,01-Dec-2026,EMP179,Meena Nair,Marketing,Absent,,,,,,Unique
+ATT1248,02-Dec-2026,EMP179,Meena Nair,Marketing,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1249,03-Dec-2026,EMP179,Meena Nair,Marketing,Absent,,,,,,Unique
+ATT1250,04-Dec-2026,EMP179,Meena Nair,Marketing,Absent,,,,,,Unique
+ATT1251,05-Dec-2026,EMP179,Meena Nair,Marketing,Absent,,,,,,Unique
+ATT1252,06-Dec-2026,EMP179,Meena Nair,Marketing,Holiday,,,,,,Unique
+ATT1253,07-Dec-2026,EMP179,Meena Nair,Marketing,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1254,01-Dec-2026,EMP180,Ishita Reddy,Engineering,Leave,,,,,,Unique
+ATT1255,02-Dec-2026,EMP180,Ishita Reddy,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1256,03-Dec-2026,EMP180,Ishita Reddy,Engineering,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1257,04-Dec-2026,EMP180,Ishita Reddy,Engineering,Leave,,,,,,Unique
+ATT1258,05-Dec-2026,EMP180,Ishita Reddy,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1259,06-Dec-2026,EMP180,Ishita Reddy,Engineering,Holiday,,,,,,Unique
+ATT1260,07-Dec-2026,EMP180,Ishita Reddy,Engineering,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1261,01-Dec-2026,EMP181,Kavya Verma,Marketing,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1262,02-Dec-2026,EMP181,Kavya Verma,Marketing,Leave,,,,,,Unique
+ATT1263,03-Dec-2026,EMP181,Kavya Verma,Marketing,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1264,04-Dec-2026,EMP181,Kavya Verma,Marketing,Leave,,,,,,Unique
+ATT1265,05-Dec-2026,EMP181,Kavya Verma,Marketing,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1266,06-Dec-2026,EMP181,Kavya Verma,Marketing,Holiday,,,,,,Unique
+ATT1267,07-Dec-2026,EMP181,Kavya Verma,Marketing,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1268,01-Dec-2026,EMP182,Arun Menon,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1269,02-Dec-2026,EMP182,Arun Menon,Finance,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1270,03-Dec-2026,EMP182,Arun Menon,Finance,Leave,,,,,,Unique
+ATT1271,04-Dec-2026,EMP182,Arun Menon,Finance,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1272,05-Dec-2026,EMP182,Arun Menon,Finance,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1273,06-Dec-2026,EMP182,Arun Menon,Finance,Holiday,,,,,,Unique
+ATT1274,07-Dec-2026,EMP182,Arun Menon,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1275,01-Dec-2026,EMP183,Mohan Rao,Accounting,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1276,02-Dec-2026,EMP183,Mohan Rao,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1277,03-Dec-2026,EMP183,Mohan Rao,Accounting,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1278,04-Dec-2026,EMP183,Mohan Rao,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1279,05-Dec-2026,EMP183,Mohan Rao,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1280,06-Dec-2026,EMP183,Mohan Rao,Accounting,Holiday,,,,,,Unique
+ATT1281,07-Dec-2026,EMP183,Mohan Rao,Accounting,Leave,,,,,,Unique
+ATT1282,01-Dec-2026,EMP184,Deepa Gupta,Human Resources,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1283,02-Dec-2026,EMP184,Deepa Gupta,Human Resources,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1284,03-Dec-2026,EMP184,Deepa Gupta,Human Resources,Leave,,,,,,Unique
+ATT1285,04-Dec-2026,EMP184,Deepa Gupta,Human Resources,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1286,05-Dec-2026,EMP184,Deepa Gupta,Human Resources,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1287,06-Dec-2026,EMP184,Deepa Gupta,Human Resources,Holiday,,,,,,Unique
+ATT1288,07-Dec-2026,EMP184,Deepa Gupta,Human Resources,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1289,01-Dec-2026,EMP185,Sneha Gupta,IT,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1290,02-Dec-2026,EMP185,Sneha Gupta,IT,Leave,,,,,,Unique
+ATT1291,03-Dec-2026,EMP185,Sneha Gupta,IT,Leave,,,,,,Unique
+ATT1292,04-Dec-2026,EMP185,Sneha Gupta,IT,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1293,05-Dec-2026,EMP185,Sneha Gupta,IT,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT1294,06-Dec-2026,EMP185,Sneha Gupta,IT,Holiday,,,,,,Unique
+ATT1295,07-Dec-2026,EMP185,Sneha Gupta,IT,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1296,01-Dec-2026,EMP186,Nisha Reddy,Finance,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1297,02-Dec-2026,EMP186,Nisha Reddy,Finance,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT1298,03-Dec-2026,EMP186,Nisha Reddy,Finance,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1299,04-Dec-2026,EMP186,Nisha Reddy,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1300,05-Dec-2026,EMP186,Nisha Reddy,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1301,06-Dec-2026,EMP186,Nisha Reddy,Finance,Holiday,,,,,,Unique
+ATT1302,07-Dec-2026,EMP186,Nisha Reddy,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1303,01-Dec-2026,EMP187,Arun Kumar,Finance,Leave,,,,,,Unique
+ATT1304,02-Dec-2026,EMP187,Arun Kumar,Finance,Leave,,,,,,Unique
+ATT1305,03-Dec-2026,EMP187,Arun Kumar,Finance,Absent,,,,,,Unique
+ATT1306,04-Dec-2026,EMP187,Arun Kumar,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1307,05-Dec-2026,EMP187,Arun Kumar,Finance,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1308,06-Dec-2026,EMP187,Arun Kumar,Finance,Holiday,,,,,,Unique
+ATT1309,07-Dec-2026,EMP187,Arun Kumar,Finance,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1310,01-Dec-2026,EMP188,Varun Verma,Sales,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1311,02-Dec-2026,EMP188,Varun Verma,Sales,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1312,03-Dec-2026,EMP188,Varun Verma,Sales,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1313,04-Dec-2026,EMP188,Varun Verma,Sales,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1314,05-Dec-2026,EMP188,Varun Verma,Sales,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1315,06-Dec-2026,EMP188,Varun Verma,Sales,Holiday,,,,,,Unique
+ATT1316,07-Dec-2026,EMP188,Varun Verma,Sales,Absent,,,,,,Unique
+ATT1317,01-Dec-2026,EMP189,Deepa Verma,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1318,02-Dec-2026,EMP189,Deepa Verma,IT,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1319,03-Dec-2026,EMP189,Deepa Verma,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1320,04-Dec-2026,EMP189,Deepa Verma,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1321,05-Dec-2026,EMP189,Deepa Verma,IT,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1322,06-Dec-2026,EMP189,Deepa Verma,IT,Holiday,,,,,,Unique
+ATT1323,07-Dec-2026,EMP189,Deepa Verma,IT,Leave,,,,,,Unique
+ATT1324,01-Dec-2026,EMP190,Keerthi Iyer,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1325,02-Dec-2026,EMP190,Keerthi Iyer,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1326,03-Dec-2026,EMP190,Keerthi Iyer,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1327,04-Dec-2026,EMP190,Keerthi Iyer,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1328,05-Dec-2026,EMP190,Keerthi Iyer,Finance,Absent,,,,,,Unique
+ATT1329,06-Dec-2026,EMP190,Keerthi Iyer,Finance,Holiday,,,,,,Unique
+ATT1330,07-Dec-2026,EMP190,Keerthi Iyer,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1331,01-Dec-2026,EMP191,Swathi Gupta,Finance,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1332,02-Dec-2026,EMP191,Swathi Gupta,Finance,Leave,,,,,,Unique
+ATT1333,03-Dec-2026,EMP191,Swathi Gupta,Finance,Absent,,,,,,Unique
+ATT1334,04-Dec-2026,EMP191,Swathi Gupta,Finance,Absent,,,,,,Unique
+ATT1335,05-Dec-2026,EMP191,Swathi Gupta,Finance,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1336,06-Dec-2026,EMP191,Swathi Gupta,Finance,Holiday,,,,,,Unique
+ATT1337,07-Dec-2026,EMP191,Swathi Gupta,Finance,Absent,,,,,,Unique
+ATT1338,01-Dec-2026,EMP192,Arun Verma,Human Resources,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1339,02-Dec-2026,EMP192,Arun Verma,Human Resources,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1340,03-Dec-2026,EMP192,Arun Verma,Human Resources,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1341,04-Dec-2026,EMP192,Arun Verma,Human Resources,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1342,05-Dec-2026,EMP192,Arun Verma,Human Resources,Absent,,,,,,Unique
+ATT1343,06-Dec-2026,EMP192,Arun Verma,Human Resources,Holiday,,,,,,Unique
+ATT1344,07-Dec-2026,EMP192,Arun Verma,Human Resources,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1345,01-Dec-2026,EMP193,Varun Pillai,Engineering,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1346,02-Dec-2026,EMP193,Varun Pillai,Engineering,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1347,03-Dec-2026,EMP193,Varun Pillai,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1348,04-Dec-2026,EMP193,Varun Pillai,Engineering,Leave,,,,,,Unique
+ATT1349,05-Dec-2026,EMP193,Varun Pillai,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1350,06-Dec-2026,EMP193,Varun Pillai,Engineering,Holiday,,,,,,Unique
+ATT1351,07-Dec-2026,EMP193,Varun Pillai,Engineering,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1352,01-Dec-2026,EMP194,Kavya Gupta,Human Resources,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1353,02-Dec-2026,EMP194,Kavya Gupta,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1354,03-Dec-2026,EMP194,Kavya Gupta,Human Resources,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1355,04-Dec-2026,EMP194,Kavya Gupta,Human Resources,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1356,05-Dec-2026,EMP194,Kavya Gupta,Human Resources,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1357,06-Dec-2026,EMP194,Kavya Gupta,Human Resources,Holiday,,,,,,Unique
+ATT1358,07-Dec-2026,EMP194,Kavya Gupta,Human Resources,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT1359,01-Dec-2026,EMP195,Manoj Gupta,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1360,02-Dec-2026,EMP195,Manoj Gupta,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1361,03-Dec-2026,EMP195,Manoj Gupta,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1362,04-Dec-2026,EMP195,Manoj Gupta,Finance,Absent,,,,,,Unique
+ATT1363,05-Dec-2026,EMP195,Manoj Gupta,Finance,Absent,,,,,,Unique
+ATT1364,06-Dec-2026,EMP195,Manoj Gupta,Finance,Holiday,,,,,,Unique
+ATT1365,07-Dec-2026,EMP195,Manoj Gupta,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1366,01-Dec-2026,EMP196,Rahul Gupta,Engineering,Leave,,,,,,Unique
+ATT1367,02-Dec-2026,EMP196,Rahul Gupta,Engineering,Absent,,,,,,Unique
+ATT1368,03-Dec-2026,EMP196,Rahul Gupta,Engineering,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1369,04-Dec-2026,EMP196,Rahul Gupta,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1370,05-Dec-2026,EMP196,Rahul Gupta,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1371,06-Dec-2026,EMP196,Rahul Gupta,Engineering,Holiday,,,,,,Unique
+ATT1372,07-Dec-2026,EMP196,Rahul Gupta,Engineering,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1373,01-Dec-2026,EMP197,Kavya Nair,Finance,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1374,02-Dec-2026,EMP197,Kavya Nair,Finance,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1375,03-Dec-2026,EMP197,Kavya Nair,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1376,04-Dec-2026,EMP197,Kavya Nair,Finance,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1377,05-Dec-2026,EMP197,Kavya Nair,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1378,06-Dec-2026,EMP197,Kavya Nair,Finance,Holiday,,,,,,Unique
+ATT1379,07-Dec-2026,EMP197,Kavya Nair,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1380,01-Dec-2026,EMP198,Deepa Kumar,Marketing,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1381,02-Dec-2026,EMP198,Deepa Kumar,Marketing,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1382,03-Dec-2026,EMP198,Deepa Kumar,Marketing,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1383,04-Dec-2026,EMP198,Deepa Kumar,Marketing,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1384,05-Dec-2026,EMP198,Deepa Kumar,Marketing,Leave,,,,,,Unique
+ATT1385,06-Dec-2026,EMP198,Deepa Kumar,Marketing,Holiday,,,,,,Unique
+ATT1386,07-Dec-2026,EMP198,Deepa Kumar,Marketing,Absent,,,,,,Unique
+ATT1387,01-Dec-2026,EMP199,Ishita Verma,Sales,Absent,,,,,,Unique
+ATT1388,02-Dec-2026,EMP199,Ishita Verma,Sales,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1389,03-Dec-2026,EMP199,Ishita Verma,Sales,Absent,,,,,,Unique
+ATT1390,04-Dec-2026,EMP199,Ishita Verma,Sales,Absent,,,,,,Unique
+ATT1391,05-Dec-2026,EMP199,Ishita Verma,Sales,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1392,06-Dec-2026,EMP199,Ishita Verma,Sales,Holiday,,,,,,Unique
+ATT1393,07-Dec-2026,EMP199,Ishita Verma,Sales,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1394,01-Dec-2026,EMP200,Asha Gupta,IT,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1395,02-Dec-2026,EMP200,Asha Gupta,IT,Absent,,,,,,Unique
+ATT1396,03-Dec-2026,EMP200,Asha Gupta,IT,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1397,04-Dec-2026,EMP200,Asha Gupta,IT,Absent,,,,,,Unique
+ATT1398,05-Dec-2026,EMP200,Asha Gupta,IT,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1399,06-Dec-2026,EMP200,Asha Gupta,IT,Holiday,,,,,,Unique
+ATT1400,07-Dec-2026,EMP200,Asha Gupta,IT,Leave,,,,,,Unique
+ATT1401,01-Dec-2026,EMP201,Logesh Rao,IT,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1402,02-Dec-2026,EMP201,Logesh Rao,IT,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT1403,03-Dec-2026,EMP201,Logesh Rao,IT,Leave,,,,,,Unique
+ATT1404,04-Dec-2026,EMP201,Logesh Rao,IT,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1405,05-Dec-2026,EMP201,Logesh Rao,IT,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1406,06-Dec-2026,EMP201,Logesh Rao,IT,Holiday,,,,,,Unique
+ATT1407,07-Dec-2026,EMP201,Logesh Rao,IT,Absent,,,,,,Unique
+ATT1408,01-Dec-2026,EMP202,Ananya Kumar,Sales,Absent,,,,,,Unique
+ATT1409,02-Dec-2026,EMP202,Ananya Kumar,Sales,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1410,03-Dec-2026,EMP202,Ananya Kumar,Sales,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1411,04-Dec-2026,EMP202,Ananya Kumar,Sales,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1412,05-Dec-2026,EMP202,Ananya Kumar,Sales,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1413,06-Dec-2026,EMP202,Ananya Kumar,Sales,Holiday,,,,,,Unique
+ATT1414,07-Dec-2026,EMP202,Ananya Kumar,Sales,Leave,,,,,,Unique
+ATT1415,01-Dec-2026,EMP203,Rohan Reddy,Finance,Absent,,,,,,Unique
+ATT1416,02-Dec-2026,EMP203,Rohan Reddy,Finance,Leave,,,,,,Unique
+ATT1417,03-Dec-2026,EMP203,Rohan Reddy,Finance,Absent,,,,,,Unique
+ATT1418,04-Dec-2026,EMP203,Rohan Reddy,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1419,05-Dec-2026,EMP203,Rohan Reddy,Finance,Leave,,,,,,Unique
+ATT1420,06-Dec-2026,EMP203,Rohan Reddy,Finance,Holiday,,,,,,Unique
+ATT1421,07-Dec-2026,EMP203,Rohan Reddy,Finance,Absent,,,,,,Unique
+ATT1422,01-Dec-2026,EMP204,Manoj Patel,Finance,Leave,,,,,,Unique
+ATT1423,02-Dec-2026,EMP204,Manoj Patel,Finance,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT1424,03-Dec-2026,EMP204,Manoj Patel,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1425,04-Dec-2026,EMP204,Manoj Patel,Finance,Leave,,,,,,Unique
+ATT1426,05-Dec-2026,EMP204,Manoj Patel,Finance,Absent,,,,,,Unique
+ATT1427,06-Dec-2026,EMP204,Manoj Patel,Finance,Holiday,,,,,,Unique
+ATT1428,07-Dec-2026,EMP204,Manoj Patel,Finance,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1429,01-Dec-2026,EMP205,Ananya Rao,Finance,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1430,02-Dec-2026,EMP205,Ananya Rao,Finance,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1431,03-Dec-2026,EMP205,Ananya Rao,Finance,Leave,,,,,,Unique
+ATT1432,04-Dec-2026,EMP205,Ananya Rao,Finance,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1433,05-Dec-2026,EMP205,Ananya Rao,Finance,Leave,,,,,,Unique
+ATT1434,06-Dec-2026,EMP205,Ananya Rao,Finance,Holiday,,,,,,Unique
+ATT1435,07-Dec-2026,EMP205,Ananya Rao,Finance,Absent,,,,,,Unique
+ATT1436,01-Dec-2026,EMP206,Rohan Patel,Finance,Leave,,,,,,Unique
+ATT1437,02-Dec-2026,EMP206,Rohan Patel,Finance,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1438,03-Dec-2026,EMP206,Rohan Patel,Finance,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1439,04-Dec-2026,EMP206,Rohan Patel,Finance,Present,09:00,17:00,8.00,8.00,0.00,Unique
+ATT1440,05-Dec-2026,EMP206,Rohan Patel,Finance,Present,08:30,16:30,8.00,8.00,0.00,Unique
+ATT1441,06-Dec-2026,EMP206,Rohan Patel,Finance,Holiday,,,,,,Unique
+ATT1442,07-Dec-2026,EMP206,Rohan Patel,Finance,Absent,,,,,,Unique
+ATT1443,01-Dec-2026,EMP207,Swathi Iyer,Human Resources,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1444,02-Dec-2026,EMP207,Swathi Iyer,Human Resources,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1445,03-Dec-2026,EMP207,Swathi Iyer,Human Resources,Leave,,,,,,Unique
+ATT1446,04-Dec-2026,EMP207,Swathi Iyer,Human Resources,Leave,,,,,,Unique
+ATT1447,05-Dec-2026,EMP207,Swathi Iyer,Human Resources,Leave,,,,,,Unique
+ATT1448,06-Dec-2026,EMP207,Swathi Iyer,Human Resources,Holiday,,,,,,Unique
+ATT1449,07-Dec-2026,EMP207,Swathi Iyer,Human Resources,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1450,01-Dec-2026,EMP208,Suresh Kumar,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1451,02-Dec-2026,EMP208,Suresh Kumar,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1452,03-Dec-2026,EMP208,Suresh Kumar,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1453,04-Dec-2026,EMP208,Suresh Kumar,Accounting,Leave,,,,,,Unique
+ATT1454,05-Dec-2026,EMP208,Suresh Kumar,Accounting,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1455,06-Dec-2026,EMP208,Suresh Kumar,Accounting,Holiday,,,,,,Unique
+ATT1456,07-Dec-2026,EMP208,Suresh Kumar,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1457,01-Dec-2026,EMP209,Sanjay Verma,IT,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1458,02-Dec-2026,EMP209,Sanjay Verma,IT,Absent,,,,,,Unique
+ATT1459,03-Dec-2026,EMP209,Sanjay Verma,IT,Absent,,,,,,Unique
+ATT1460,04-Dec-2026,EMP209,Sanjay Verma,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1461,05-Dec-2026,EMP209,Sanjay Verma,IT,Absent,,,,,,Unique
+ATT1462,06-Dec-2026,EMP209,Sanjay Verma,IT,Holiday,,,,,,Unique
+ATT1463,07-Dec-2026,EMP209,Sanjay Verma,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1464,01-Dec-2026,EMP210,Nisha Gupta,Human Resources,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1465,02-Dec-2026,EMP210,Nisha Gupta,Human Resources,Present,09:00,17:30,8.50,8.00,0.50,Unique
+ATT1466,03-Dec-2026,EMP210,Nisha Gupta,Human Resources,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1467,04-Dec-2026,EMP210,Nisha Gupta,Human Resources,Leave,,,,,,Unique
+ATT1468,05-Dec-2026,EMP210,Nisha Gupta,Human Resources,Leave,,,,,,Unique
+ATT1469,06-Dec-2026,EMP210,Nisha Gupta,Human Resources,Holiday,,,,,,Unique
+ATT1470,07-Dec-2026,EMP210,Nisha Gupta,Human Resources,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1471,01-Dec-2026,EMP211,Karthik Sharma,Finance,Absent,,,,,,Unique
+ATT1472,02-Dec-2026,EMP211,Karthik Sharma,Finance,Absent,,,,,,Unique
+ATT1473,03-Dec-2026,EMP211,Karthik Sharma,Finance,Leave,,,,,,Unique
+ATT1474,04-Dec-2026,EMP211,Karthik Sharma,Finance,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1475,05-Dec-2026,EMP211,Karthik Sharma,Finance,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1476,06-Dec-2026,EMP211,Karthik Sharma,Finance,Holiday,,,,,,Unique
+ATT1477,07-Dec-2026,EMP211,Karthik Sharma,Finance,Present,08:30,17:45,9.25,8.00,1.25,Unique
+ATT1478,01-Dec-2026,EMP212,Arun Rao,IT,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1479,02-Dec-2026,EMP212,Arun Rao,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1480,03-Dec-2026,EMP212,Arun Rao,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1481,04-Dec-2026,EMP212,Arun Rao,IT,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1482,05-Dec-2026,EMP212,Arun Rao,IT,Present,09:00,18:15,9.25,8.00,1.25,Unique
+ATT1483,06-Dec-2026,EMP212,Arun Rao,IT,Holiday,,,,,,Unique
+ATT1484,07-Dec-2026,EMP212,Arun Rao,IT,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1485,01-Dec-2026,EMP213,Pranav Patel,Engineering,Present,08:45,17:45,9.00,8.00,1.00,Unique
+ATT1486,02-Dec-2026,EMP213,Pranav Patel,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1487,03-Dec-2026,EMP213,Pranav Patel,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1488,04-Dec-2026,EMP213,Pranav Patel,Engineering,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1489,05-Dec-2026,EMP213,Pranav Patel,Engineering,Present,09:15,17:30,8.25,8.00,0.25,Unique
+ATT1490,06-Dec-2026,EMP213,Pranav Patel,Engineering,Holiday,,,,,,Unique
+ATT1491,07-Dec-2026,EMP213,Pranav Patel,Engineering,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1492,01-Dec-2026,EMP214,Sanjay Sharma,Accounting,Present,08:45,18:00,9.25,8.00,1.25,Unique
+ATT1493,02-Dec-2026,EMP214,Sanjay Sharma,Accounting,Present,08:30,17:30,9.00,8.00,1.00,Unique
+ATT1494,03-Dec-2026,EMP214,Sanjay Sharma,Accounting,Present,09:00,18:00,9.00,8.00,1.00,Unique
+ATT1495,04-Dec-2026,EMP214,Sanjay Sharma,Accounting,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1496,05-Dec-2026,EMP214,Sanjay Sharma,Accounting,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT1497,06-Dec-2026,EMP214,Sanjay Sharma,Accounting,Holiday,,,,,,Unique
+ATT1498,07-Dec-2026,EMP214,Sanjay Sharma,Accounting,Present,08:45,17:15,8.50,8.00,0.50,Unique
+ATT1499,01-Dec-2026,EMP215,Varun Singh,Sales,Present,08:45,17:00,8.25,8.00,0.25,Unique
+ATT1500,02-Dec-2026,EMP215,Varun Singh,Sales,Present,09:15,17:15,8.00,8.00,0.00,Unique
+ATT1501,03-Dec-2026,EMP215,Varun Singh,Sales,Leave,,,,,,Unique
+ATT1502,04-Dec-2026,EMP215,Varun Singh,Sales,Absent,,,,,,Unique
+ATT1503,05-Dec-2026,EMP215,Varun Singh,Sales,Absent,,,,,,Unique
+ATT1504,06-Dec-2026,EMP215,Varun Singh,Sales,Holiday,,,,,,Unique
+ATT1505,07-Dec-2026,EMP215,Varun Singh,Sales,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1506,01-Dec-2026,EMP216,Ananya Menon,IT,Leave,,,,,,Unique
+ATT1507,02-Dec-2026,EMP216,Ananya Menon,IT,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1508,03-Dec-2026,EMP216,Ananya Menon,IT,Leave,,,,,,Unique
+ATT1509,04-Dec-2026,EMP216,Ananya Menon,IT,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1510,05-Dec-2026,EMP216,Ananya Menon,IT,Leave,,,,,,Unique
+ATT1511,06-Dec-2026,EMP216,Ananya Menon,IT,Holiday,,,,,,Unique
+ATT1512,07-Dec-2026,EMP216,Ananya Menon,IT,Leave,,,,,,Unique
+ATT1513,01-Dec-2026,EMP217,Pranav Kumar,Accounting,Present,08:30,17:00,8.50,8.00,0.50,Unique
+ATT1514,02-Dec-2026,EMP217,Pranav Kumar,Accounting,Absent,,,,,,Unique
+ATT1515,03-Dec-2026,EMP217,Pranav Kumar,Accounting,Leave,,,,,,Unique
+ATT1516,04-Dec-2026,EMP217,Pranav Kumar,Accounting,Present,08:30,16:45,8.25,8.00,0.25,Unique
+ATT1517,05-Dec-2026,EMP217,Pranav Kumar,Accounting,Leave,,,,,,Unique
+ATT1518,06-Dec-2026,EMP217,Pranav Kumar,Accounting,Holiday,,,,,,Unique
+ATT1519,07-Dec-2026,EMP217,Pranav Kumar,Accounting,Present,08:45,16:45,8.00,8.00,0.00,Unique
+ATT1520,01-Dec-2026,EMP218,Varun Gupta,Accounting,Leave,,,,,,Unique
+ATT1521,02-Dec-2026,EMP218,Varun Gupta,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1522,03-Dec-2026,EMP218,Varun Gupta,Accounting,Leave,,,,,,Unique
+ATT1523,04-Dec-2026,EMP218,Varun Gupta,Accounting,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1524,05-Dec-2026,EMP218,Varun Gupta,Accounting,Present,09:30,17:45,8.25,8.00,0.25,Unique
+ATT1525,06-Dec-2026,EMP218,Varun Gupta,Accounting,Holiday,,,,,,Unique
+ATT1526,07-Dec-2026,EMP218,Varun Gupta,Accounting,Absent,,,,,,Unique
+ATT1527,01-Dec-2026,EMP219,Asha Singh,Accounting,Present,09:15,18:30,9.25,8.00,1.25,Unique
+ATT1528,02-Dec-2026,EMP219,Asha Singh,Accounting,Present,09:30,18:30,9.00,8.00,1.00,Unique
+ATT1529,03-Dec-2026,EMP219,Asha Singh,Accounting,Present,09:15,18:15,9.00,8.00,1.00,Unique
+ATT1530,04-Dec-2026,EMP219,Asha Singh,Accounting,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1531,05-Dec-2026,EMP219,Asha Singh,Accounting,Present,09:30,17:30,8.00,8.00,0.00,Unique
+ATT1532,06-Dec-2026,EMP219,Asha Singh,Accounting,Holiday,,,,,,Unique
+ATT1533,07-Dec-2026,EMP219,Asha Singh,Accounting,Present,09:30,18:00,8.50,8.00,0.50,Unique
+ATT1534,01-Dec-2026,EMP220,Rahul Nair,Engineering,Leave,,,,,,Unique
+ATT1535,02-Dec-2026,EMP220,Rahul Nair,Engineering,Present,09:30,18:45,9.25,8.00,1.25,Unique
+ATT1536,03-Dec-2026,EMP220,Rahul Nair,Engineering,Present,09:15,17:45,8.50,8.00,0.50,Unique
+ATT1537,04-Dec-2026,EMP220,Rahul Nair,Engineering,Absent,,,,,,Unique
+ATT1538,05-Dec-2026,EMP220,Rahul Nair,Engineering,Present,09:00,17:15,8.25,8.00,0.25,Unique
+ATT1539,06-Dec-2026,EMP220,Rahul Nair,Engineering,Holiday,,,,,,Unique
+ATT1540,07-Dec-2026,EMP220,Rahul Nair,Engineering,Present,08:45,18:00,9.25,8.00,1.25,Unique

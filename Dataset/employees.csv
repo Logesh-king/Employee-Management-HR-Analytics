@@ -1,0 +1,8 @@
+﻿Department,Gender,Employment_Status,Job_Level,Location,Business_Unit,Attendance_Status
+Accounting,Male,Currently Employed,Junior,Chennai,Corporate,Present
+Engineering,Female,Exited,Associate,Bengaluru,Manufacturing,Absent
+Finance,,On Leave,Senior,Mumbai,Research & Development,Leave
+Human Resources,,,Manager,Delhi,Specialty Products,Holiday
+IT,,,Director,Coimbatore,,
+Marketing,,,,Hyderabad,,
+Sales,,,,Pune,,
